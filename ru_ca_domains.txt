@@ -8941,6 +8941,7 @@ cert.nuc-8d292601b4d44377.tougher-astonishment.ru
 cert.nuc-8f93c877b80141e6.tougher-astonishment.ru
 cert.nuc-8fb1919bf82a4bbd.unforgettable-keenly.ru
 cert.nuc-90e626440bb846b5.tougher-astonishment.ru
+cert.nuc-92d213d64cc445b9.genuine-productive.ru
 cert.nuc-9311bd97606f4f5c.tougher-astonishment.ru
 cert.nuc-93bf06b6b36a4a5b.unforgettable-keenly.ru
 cert.nuc-95d448c5cb234f4d.unforgettable-keenly.ru
@@ -8959,6 +8960,7 @@ cert.nuc-a80cd037ead64978.unforgettable-keenly.ru
 cert.nuc-a8c0d0a22dfd40f8.tougher-astonishment.ru
 cert.nuc-aa17664d70784632.unforgettable-keenly.ru
 cert.nuc-ab22636d13b94ab0.tougher-astonishment.ru
+cert.nuc-abb974df43fc4218.respite-blossom.ru
 cert.nuc-ac7b9eadf3304f7f.unforgettable-keenly.ru
 cert.nuc-b037c7dda2a84c96.tougher-astonishment.ru
 cert.nuc-b0792827c5a04e0c.unforgettable-keenly.ru
@@ -13493,6 +13495,7 @@ invest-public-api.tbank-online.com
 invest.abr.ru
 invest.alfabank.ru
 invest.alfadirect.ru
+invest.allinpower.ru
 invest.alrosa.ru
 invest.auth.alfabank.ru
 invest.domrfbank.ru
@@ -17391,6 +17394,7 @@ nuc-df727f3ed660495a.finest-recommendation.ru
 nuc-e06370b7298c40c5.prodigiously-outstrip.ru
 nuc-e1054ed7d4044105.prodigiously-outstrip.ru
 nuc-e1dc772853414b99.finest-recommendation.ru
+nuc-e46d719d0d2c4e15.finest-recommendation.ru
 nuc-e54789dc346e4cef.exult-unparalleled.ru
 nuc-e6217ddc9f224da5.profusion-nonviolence.ru
 nuc-e7b2526b33d1459d.profusion-nonviolence.ru
