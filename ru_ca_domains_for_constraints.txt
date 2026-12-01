@@ -1095,6 +1095,7 @@ dsp-rambler.ru
 dsyst.com
 dt1520.ru
 dtb1.ru
+dubovblog.ru
 duckdns.org
 dudu2.ru
 dumabratsk.ru
@@ -4537,6 +4538,7 @@ teslab.ru
 test-er.ru
 test-megamarket.ru
 test2026.site
+testing-is.fun
 testkontur.ru
 testmo.ru
 testoria.net
