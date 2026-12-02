@@ -306,6 +306,7 @@ aq.ru
 aquainf.ru
 aquatelecom.ru
 arbor-vitae.ru
+architectdemidoff.ru
 archiv.ru
 archives.ru
 arcrem.ru
@@ -936,6 +937,7 @@ dealsy.ru
 dealsy.tech
 debitoriya.ru
 decosystems.ru
+ded-moroz-zakaz.ru
 def.zone
 defense-aeromax.ru
 defense.insure
@@ -1024,6 +1026,7 @@ dk-pay.dev
 dk-pay.ru
 dkbud.ru
 dltru.org
+dm-forpost.ru
 dmclk.ru
 dmitriykhotimskiy.ru
 dms-ugsk.ru
@@ -1643,6 +1646,7 @@ greentechpro.ru
 grfc.ru
 gring.pro
 griser.ru
+gro32.ru
 gro48.ru
 gronvos.ru
 grunwald.ru
@@ -2125,6 +2129,7 @@ konturbank.ru
 konus.group
 kopss43.ru
 koresh-panel.ru
+korona.net
 korotyshev.ru
 koruel.ru
 korusconsulting.ru
@@ -2315,6 +2320,7 @@ lookl.ru
 loonabrowser.ru
 loskiq.ru
 lot-online.ru
+lpj-parfum.ru
 ls.ru
 lsfgame.ru
 lubteplo.ru
@@ -2364,11 +2370,13 @@ mailrugroup.com
 mailrugroup.ru
 mailserver.ru
 major-express.ru
+makaroni.ru
 makc.ru
 makclife-dev.ru
 makclife-test.ru
 makclife.ru
 makcm.ru
+makendorf.ru
 makeyev.ru
 makovetsky.ru
 malachite-spb.ru
@@ -2428,6 +2436,7 @@ mcst.ru
 mcurl.ru
 mcx.ru
 mcxrk.ru
+md404.ru
 mdcs.ru
 mdeng.ru
 mdigital.ru
@@ -2769,6 +2778,7 @@ netology.ru
 netoservices.ru
 neuro-nix.space
 neuro.net
+nevaline.com
 nevametal.com
 nevelgrad.ru
 newbank.ru
@@ -2852,6 +2862,7 @@ novatek-spgt.ru
 novatek44.ru
 novikom.ru
 novkfo.ru
+novmrg.ru
 novo-sibirsk.ru
 novoalexcrb.ru
 novobank.ru
@@ -2898,6 +2909,7 @@ nsgsoft.ru
 nsis.ru
 nskbl.ru
 nso.ru
+nspk.com
 nspk.ru
 nt33.ru
 ntc-cc.ru
@@ -3202,6 +3214,7 @@ pipeline-science.ru
 pirogov-center.ru
 pirogov-vestnik.ru
 piterglass.ru
+piuv.ru
 pixmart.ru
 pkfoms.ru
 pkitrans.ru
@@ -3268,6 +3281,7 @@ pr-cbs.ru
 pr-pay.ru
 pradas.ru
 pradas.su
+pragmatiksim.ru
 pravmin74.ru
 pravorub.ru
 predg-rb.ru
@@ -3914,6 +3928,7 @@ school495.ru
 sciact.ru
 scloud.ru
 scoring.ru
+scpv.ru
 screspect.ru
 sd-next.ru
 sdco.ru
