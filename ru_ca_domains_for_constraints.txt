@@ -45,6 +45,7 @@
 2mon.ru
 2w.ru
 34gaz.ru
+34regiongaz.ru
 38fbuz.ru
 3qs.ru
 41fbuz.ru
@@ -156,6 +157,7 @@ aiandru.ru
 aiandsoft.ru
 aihor.ru
 aij.ru
+aip.ooo
 aipetri.land
 aipraktikai.ru
 airkaluga.ru
@@ -591,6 +593,7 @@ bnal.ru
 bnnapp.com
 bnpltests.ru
 bnpparibasbank.ru
+bnprofi.ru
 bo-sevastopol.ru
 boardmind.ru
 bolzen.pro
@@ -1916,6 +1919,7 @@ ippay.ru
 ippe.ru
 ippss.ru
 ipsnok.ru
+iptronic.ru
 ipu.ru
 ir-tech.ru
 irao-engineering.ru
@@ -2624,9 +2628,12 @@ mpu-spb.ru
 mradx.net
 mradx.ru
 mrg-online.ru
+mrg-v.ru
+mrg-v.su
 mrgcdn.net
 mrgcdn.ru
 mrgtula.ru
+mrgv.ru
 mriya.events
 mriya.me
 mriyajob.ru
@@ -2718,6 +2725,7 @@ myschoolcard.ru
 myskb.ru
 mytrk.link
 mywi.fi
+mz12.ru
 mz19.ru
 mz26.ru
 mziork.ru
@@ -3245,6 +3253,7 @@ pleinsport.com
 plide.ru
 plite.ru
 plt.site
+plus-lab.ru
 pluspay.ru
 pmisk.ru
 pmosk.ru
@@ -3461,6 +3470,7 @@ red-soft.ru
 red1dark.ru
 reddatabase.ru
 redkit-lab.work
+redmax.ru
 redosm.ru
 reestr-proton.ru
 reestrrn.ru
@@ -4530,6 +4540,7 @@ techmarkett.ru
 technodrom.ru
 technohook.ru
 technologiya.ru
+technomoscow.ru
 technoscore.ru
 tecscheme.org
 tecscheme.ru
@@ -4687,6 +4698,7 @@ ttk.ru
 ttransp.ru
 tubrb.ru
 tulamash.ru
+tulammo.ru
 tulaobr.ru
 tulatrans.ru
 tulunadm.ru
@@ -5219,6 +5231,7 @@ xn--74-glcazquyatc.xn--p1ai
 xn--80a2alo.xn--p1ai
 xn--80aa2azabkj.xn--p1ai
 xn--80aa3ak5a.xn--p1ai
+xn--80aa4ahug.xn--p1ai
 xn--80aaa0ah4bemef6c.xn--p1ai
 xn--80aaa6cmfh0a9d.xn--p1ai
 xn--80aaaa1bhnclcci1cl5c4ep.xn--p1ai
@@ -5521,6 +5534,7 @@ zdravografika.ru
 zdship.ru
 ze.parts
 zefir-llc.ru
+zefirki.net
 zemcombank.ru
 zemsky.ru
 zen.me
