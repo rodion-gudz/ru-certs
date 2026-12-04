@@ -888,6 +888,7 @@ csvr.ru
 ctrlz.ru
 cu.ru
 cumcraft.ru
+cup-gpn.ru
 curator.pro
 curious.ru
 custis.ru
@@ -1639,7 +1640,10 @@ gpeople.online
 gpkk.ru
 gpm.ru
 gpmd.ru
+gpn-promo.ru
+gpn-trade.ru
 gpnbonus.ru
+gpncard.ru
 gpnmarket.ru
 gpsr.ru
 grachcson.ru
@@ -2146,6 +2150,7 @@ korusconsulting.ru
 koshelek.app
 koshelev-bank.ru
 kostenok.ru
+kotlasteatr.ru
 kotlin-novator.ru
 kozlov-roman.ru
 kpb2.ru
@@ -2167,6 +2172,7 @@ krasnogvardeiskoe.info
 krasstat.ru
 krastsvetmet.ru
 kraysport.ru
+kraysportinfo.ru
 krdelectro.ru
 krdgp11.ru
 kreditka.expert
@@ -2477,6 +2483,7 @@ megaplan.ru
 megatech-it.ru
 meinfx.ru
 melium.tech
+mephi.ru
 merlion.ru
 mes-business.ru
 mes-elektrik.ru
@@ -2954,6 +2961,7 @@ o3team.ru
 oaoapz.com
 oaosu.ru
 oaovoentorg.ru
+oas56.ru
 oatt-spo.ru
 obl72.ru
 oblteh.ru
@@ -3070,6 +3078,8 @@ operaizh.ru
 opinionlab.ru
 opkrt.ru
 opmoscow.ru
+opti-24.com
+opti-24.ru
 optimal.systems
 opus11.ru
 orb.ru
@@ -4324,6 +4334,7 @@ stalcom.com
 stallect.ru
 stalsmt.ru
 standoff365.com
+stanki.ru
 stankin.ru
 star-pro.ru
 star-smile.ru
@@ -4332,6 +4343,7 @@ starcrb.ru
 starlink.ru
 starompos.ru
 startcm.ru
+startupdrive.ru
 startups.su
 startupsummit.ru
 static-content.ru
@@ -5119,6 +5131,7 @@ wealthim.ru
 web-dnk.ru
 web3tech.ru
 webbankir-api.com
+webneft.ru
 webquik.ru
 websib.ru
 webview-mirror.ru
