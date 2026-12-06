@@ -2636,6 +2636,7 @@ mpaes.ru
 mpbank.online
 mpcompany.ru
 mpmaxitest.ru
+mpoint55.ru
 mpr26.ru
 mptk55.ru
 mpu-spb.ru
@@ -5420,6 +5421,7 @@ xn--c1an2a.xn--p1ai
 xn--c1aws.xn--p1ai
 xn--c1azic8c.xn--p1ai
 xn--d1abicxkmi7j.xn--p1ai
+xn--d1abosii.xn--p1ai
 xn--d1acakl8aqa2a.xn--p1ai
 xn--d1acckhirjhcjda0nf.xn--p1ai
 xn--d1achcanypala0j.xn--p1ai
