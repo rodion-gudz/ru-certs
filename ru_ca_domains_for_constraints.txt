@@ -218,7 +218,12 @@ alfastrah.com
 alfastrah.ru
 alfastrahoms.ru
 alfazdrav.ru
+algopartners.ru
 algoritm-bim.ru
+algoritmika.org
+algoritmika.su
+algoritmika.tech
+algteam.ru
 allinpower.ru
 alljava.ru
 alltrains.ru
@@ -374,6 +379,7 @@ astrg.ru
 astrobl.ru
 astrovolga.ru
 astrovolga.tech
+astrum.team
 asu-leader.ru
 asudd.net
 asugo.ru
@@ -434,6 +440,7 @@ avtotorgbank.ru
 awardme.ru
 axiomatika.ru
 axiomclass.ru
+axion.ru
 aykt.ru
 ayratbirdin.ru
 azbykait.ru
@@ -863,6 +870,7 @@ crimea.com
 crimearw.ru
 crmnote.ru
 croc.ru
+crocke.ru
 cross-kpk.ru
 crpribor.ru
 crpt.ru
@@ -1019,6 +1027,7 @@ dipaul.ru
 dipos.ru
 direct-credit.dev
 direct-credit.ru
+direct-credit.team
 directstar.ru
 disc-o.cloud
 disclabs.ru
@@ -1668,6 +1677,7 @@ gsk132.ru
 gsmk.ru
 gsnspb.ru
 gsrk.ru
+gt-sg.ru
 gtalk.pro
 gtyprofill.ru
 gu-st.ru
@@ -2574,6 +2584,7 @@ mmzavod.ru
 mnbank.ru
 mng.tl
 mnogo.app
+mnptes.ru
 mo-medsvc.ru
 mo-vsk.ru
 mob-trs.org
@@ -3222,6 +3233,7 @@ petersburgedu.ru
 petprojects1.ru
 petrozavodsk-mo.ru
 petrrb.ru
+petrus.ru
 pewete.ru
 pfc-cska.com
 pfc.ru
@@ -4795,6 +4807,7 @@ ukpir.ru
 ukplus.ru
 ukraina.ru
 ukrfc.ru
+uksg.ru
 ukshmao.ru
 ulminfin.ru
 uln-ix.ru
@@ -5018,6 +5031,7 @@ vniigaz-cert.ru
 vniir.ru
 vniitf.ru
 vnukovo.ru
+voca.tech
 voda-nt.ru
 vodaplus.ru
 vodokanal-museum.ru
@@ -5135,6 +5149,7 @@ webbankir-api.com
 webneft.ru
 webquik.ru
 websib.ru
+webtools11.ru
 webview-mirror.ru
 weplatform.ru
 werlock.ru
@@ -5297,6 +5312,7 @@ xn--80aagyfeexajjkifg.xn--p1ai
 xn--80aahf2akkincfh.xn--p1ai
 xn--80aahrca5bqhk0m.xn--p1acf
 xn--80aahrca5bqhk0m.xn--p1ai
+xn--80aaiuamdkqux.xn--p1ai
 xn--80aaks9bdd.xn--p1ai
 xn--80aalotit.xn--p1ai
 xn--80aalqacudkeiwckpc.xn--p1ai
@@ -5336,6 +5352,7 @@ xn--80adgfif4ajc3e5cxc.xn--p1ai
 xn--80ae1alafffj1i.xn--p1ai
 xn--80aeakmgi9azaci1dvg.xn--p1ai
 xn--80aebecah6apa1adyldqm2sra.xn--p1ai
+xn--80aed3arfhd.xn--p1acf
 xn--80aefebaq2aefmjn9bxd.xn--p1ai
 xn--80aegbkvxddlre.xn--p1ai
 xn--80aegdqmtlj.xn--p1ai
@@ -5382,6 +5399,7 @@ xn--90agc3adhkeq3d.xn--p1ai
 xn--90agdanti8bgb8b6c.xn--p1ai
 xn--90ahujfeif.xn--p1ai
 xn--90aiajje0ahibxc.xn--p1ai
+xn--90aihhdxna0a.xn--p1ai
 xn--90aijkdmaud0d.xn--p1ai
 xn--90aivcdt6dxbc.xn--p1ai
 xn--90anfigdkpy.xn--p1ai
