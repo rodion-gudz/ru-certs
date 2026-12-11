@@ -824,6 +824,7 @@ comfort-max.ru
 comfortcredit.ru
 company.ru
 companyprofile.ru
+compuway.ru
 comsep.ru
 comstar.ru
 concern-agat.ru
@@ -1120,6 +1121,7 @@ duckdns.org
 dudu2.ru
 dumabratsk.ru
 dumadzr.ru
+dumaksl.ru
 dvaugla.ru
 dvbank.ru
 dveuk-gs.ru
@@ -1826,6 +1828,7 @@ ifhub.ru
 ifxt.ru
 igcpc.ru
 igmapo.ru
+igps.ru
 ihead.ru
 ii-company.ru
 iicsk-insurance.ru
@@ -2014,6 +2017,7 @@ ivoblmed.su
 ivuslugi.ru
 izbirkom.ru
 izh-bs.ru
+izhveda.ru
 izobrb.ru
 jethome.com
 jfn.su
@@ -2108,6 +2112,7 @@ kgb26.ru
 kgm.ru
 kgma.info
 khakassia.travel
+ki50.ru
 kiberbulling.net
 kiberded.club
 kidsberries.ru
@@ -2795,6 +2800,7 @@ natk.ru
 nauengine.org
 navicom.org
 navio.auto
+navio.ru
 nayaulu.com
 nbdbank.ru
 nbgi.ru
@@ -3310,7 +3316,9 @@ pndfr.ru
 pni4spb.ru
 pnzmed.ru
 pnzreg.ru
+po-rubly.dev
 po-rubly.ru
+po-rubly.team
 pobedapartners.ru
 pochta.ru
 pochtabank.ru
@@ -4965,6 +4973,7 @@ vfbank.ru
 vgaps.ru
 vgl-sport.ru
 vgltu.ru
+viam.ru
 viaso.ru
 vid-technological.ru
 video-vk.org
