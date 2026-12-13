@@ -1148,6 +1148,7 @@ easypay.world
 eatpbank.ru
 ebs.ru
 ec-integra.ru
+ecait.ru
 ecar-airbus.ru
 echd.ru
 echo-games.ru
