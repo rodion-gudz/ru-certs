@@ -30,6 +30,7 @@
 1prime.ru
 1rkb.ru
 1sport.ru
+1stedu.ru
 1tv.ru
 1ya.su
 2090000.ru
@@ -453,6 +454,7 @@ b-catalog.ru
 b-edu.ru
 b-s-c.ru
 b22e.ru
+b2b-center.ru
 b2b-rts.ru
 bahmurov.ru
 baikalcredobank.ru
@@ -1775,6 +1777,7 @@ hippoparking.ru
 hishef.ru
 hiteknsk.ru
 hitfm.ru
+hitis.ru
 hivkuban.ru
 hkptes.ru
 hlv.ru
@@ -2274,6 +2277,7 @@ kzmayak.ru
 kznamya.ru
 la2rm.ru
 lab-company.ru
+lab100.ru
 labmining.ru
 labrx.ru
 ladoshkipay.ru
@@ -2518,6 +2522,7 @@ megaplan.ru
 megatech-it.ru
 meinfx.ru
 melium.tech
+melofon18.ru
 mephi.ru
 merlion.ru
 mes-business.ru
@@ -2863,8 +2868,10 @@ nii-kpg.ru
 nii-nk.ru
 nii-vektor.ru
 niidpo.ru
+niifi.ru
 niig.su
 niige.ru
+niime.ru
 niineptun.ru
 niip.ru
 niipolyus.ru
@@ -3004,6 +3011,7 @@ oaosu.ru
 oaovoentorg.ru
 oas56.ru
 oatt-spo.ru
+obl.ru
 obl72.ru
 oblteh.ru
 oboronregistr.ru
@@ -3828,6 +3836,7 @@ safeliner.tech
 safework.ru
 sakhagis.ru
 sakhminfin.ru
+sakhugms.ru
 saki-pirogova.ru
 salonpicker.ru
 salute.ru
@@ -3857,6 +3866,7 @@ sb-s.ru
 sb117.ru
 sbbuild.ru
 sbc.space
+sbctech.ru
 sber-a.ru
 sber-bank.by
 sber-pravo.com
@@ -4009,6 +4019,7 @@ scloud.ru
 scoring.ru
 scpv.ru
 screspect.ru
+scsbm.ru
 sd-next.ru
 sdco.ru
 sdisk.ru
@@ -4310,6 +4321,7 @@ spasskievorota.ru
 spaymentextra.ru
 spaymentsplus.ru
 spb-artschool.ru
+spb-mon.ru
 spb-neo.ru
 spb.ru
 spbbank.ru
@@ -4405,6 +4417,7 @@ stavcreative.ru
 stavendocrin.ru
 stavinvest.ru
 stavkomarchiv.ru
+stavkp6.ru
 stavkray.ru
 stavkraygaz.ru
 stavminobr.ru
@@ -5393,6 +5406,7 @@ xn--80addcszobq.xn--p1ai
 xn--80addfbb6bm6a.xn--p1ai
 xn--80addfq2alq.xn--p1ai
 xn--80adfbej0ceadr0m.xn--p1ai
+xn--80adfe1afdsghecpy0byh.xn--p1ai
 xn--80adgen0ai.xn--p1ai
 xn--80adgfif4ajc3e5cxc.xn--p1ai
 xn--80ae1alafffj1i.xn--p1ai
@@ -5550,6 +5564,7 @@ yandex-net.ru
 yandex.net
 yandex.ru
 yango.pro
+yarinterbank.ru
 yartfoms.ru
 yarz.ru
 yatec.ru
