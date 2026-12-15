@@ -127,6 +127,7 @@ admtyumen.ru
 adpo-edu.ru
 adyggaz.ru
 adygheya.ru
+adygregiongaz.ru
 aemtech.ru
 aeromax-defense.ru
 aeromax-group.ru
@@ -1801,6 +1802,7 @@ hospitalvv-sk.ru
 hostdm.ru
 hotelpost.ru
 hoteltofms.ru
+hovardhotel.ru
 hozmax.ru
 hr-abk.ru
 hrc-event.ru
@@ -2153,6 +2155,7 @@ kmp.ru
 kmp3.ru
 kmt-stanki.ru
 kmt46.ru
+kmz.ru
 knigoose.ru
 knigozakaz.ru
 knk32.ru
@@ -2468,6 +2471,7 @@ maxlib.ru
 maxpar.ru
 mazenko.ru
 mbafin.ru
+mbalans.ru
 mbbru.ru
 mbox.ooo
 mbrd.ru
@@ -3041,6 +3045,7 @@ ofd-initpro.ru
 ofd-magnit.ru
 ofd-ya.ru
 officestyle35.ru
+offy-app.ru
 ofoms.ru
 ofukem.ru
 ogk2.ru
@@ -4367,6 +4372,7 @@ sportsdzen.ru
 spravedlivo.ru
 spsc.ru
 sptz.ru
+sputnik-cfa.ru
 sputniknews.ru
 spvb.ru
 spwh.ru
@@ -4380,6 +4386,7 @@ srd.ru
 sreda23.ru
 sredi-cvetov.ru
 srmfc.ru
+sro19.pro
 srobv.su
 srv-hub.org
 ssb35.ru
