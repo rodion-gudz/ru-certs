@@ -259,6 +259,7 @@
 *.altaiensb.ru
 *.altaigov.ru
 *.altastroy-nn.ru
+*.altcge.ru
 *.altermodus.ru
 *.altspu.ru
 *.altynbank.com
@@ -2880,6 +2881,7 @@
 *.mkgtu.ru
 *.mkkbs.ru
 *.mkp.ru.net
+*.mkuros.ru
 *.ml-router.inference.cloud.ru
 *.ml.prod.sravni-team.ru
 *.ml.ptsecurity.ru
@@ -4171,6 +4173,7 @@
 *.rusnarbank.ru
 *.rusprofile.ru
 *.rusradio.ru
+*.russianhighways.ru
 *.russianpost.ru
 *.russianspacesystems.ru
 *.russiawow.ru
@@ -6225,6 +6228,7 @@
 4ma.ahml.ru
 50.rospotrebnadzor.ru
 500.magnit.ru
+51.rospotrebnadzor.ru
 52.rospotrebnadzor.ru
 52gov.ru
 54.rospotrebnadzor.ru
@@ -6866,6 +6870,7 @@ altay.dev.home.megafon.ru
 altay.home.megafon.ru
 altay.megafon.ru
 altay.staging.megafon.ru
+altcge.ru
 altermodus.ru
 altrep.dev.home.megafon.ru
 altrep.home.megafon.ru
@@ -8806,6 +8811,7 @@ business.mts.ru
 business.okbank.ru
 business.phoenix-dnr.ru
 business.psbank.ru
+business.rbabank.ru
 business.rsb.ru
 business.sinara-finance.ru
 business.sinara.ru
@@ -8896,6 +8902,8 @@ camera.rt.ru
 camera.tricolor.ru
 cameras.key.rt.ru
 camp.iturupbank.ru
+camunda-api-gateway.bcs.ru
+camunda-api-gateway2.bcs.ru
 candlepin.dev.lk.astra-team.ru
 candy-publisher.tbank-online.com
 candy-sre-bbe.candy.t-tech.ru
@@ -8978,6 +8986,7 @@ cbrs.tch.ru
 cbs.sbnk.ru
 cbspushkin.spb.ru
 cbsvib.ru
+cbw.novur.ru
 cbw2.novur.ru
 cc-new-reserve.sbermegamarket.sigma.sbrf.ru
 cc-new.sbermegamarket.sigma.sbrf.ru
@@ -9253,6 +9262,7 @@ cert.nuc-1f2863f69cc04f3c.tougher-astonishment.ru
 cert.nuc-1f3e9eb484a44fc2.unforgettable-keenly.ru
 cert.nuc-20b716ecc26942a7.respite-blossom.ru
 cert.nuc-21220ad3a35a4771.unforgettable-keenly.ru
+cert.nuc-22316830904d4abe.tougher-astonishment.ru
 cert.nuc-225f1f4cb9e141ae.unforgettable-keenly.ru
 cert.nuc-23471bb70f994d11.tougher-astonishment.ru
 cert.nuc-23a3391eb6bd45e8.unforgettable-keenly.ru
@@ -9333,6 +9343,7 @@ cert.nuc-53c8b17dae4e4b1b.unforgettable-keenly.ru
 cert.nuc-54a5d07d65fc4232.respite-blossom.ru
 cert.nuc-54cb315ce1bc4ad1.unforgettable-keenly.ru
 cert.nuc-56c3ac0adee94de6.genuine-productive.ru
+cert.nuc-57101698aaa44d25.unforgettable-keenly.ru
 cert.nuc-5862c26cbfc84f2e.tougher-astonishment.ru
 cert.nuc-597da324f52c46c0.respite-blossom.ru
 cert.nuc-5b52aee620ee4ac5.genuine-productive.ru
@@ -9371,6 +9382,7 @@ cert.nuc-6b8a889f1477449e.unforgettable-keenly.ru
 cert.nuc-6bb81c38b67c4f25.genuine-productive.ru
 cert.nuc-6c5a33765ee34c89.tougher-astonishment.ru
 cert.nuc-6d4def35de3742ec.genuine-productive.ru
+cert.nuc-6d5f783b1cf64414.genuine-productive.ru
 cert.nuc-6d9817718e384ec8.tougher-astonishment.ru
 cert.nuc-6eb7fd0e7c174adc.tougher-astonishment.ru
 cert.nuc-7056d2d5a68d4355.unforgettable-keenly.ru
@@ -9446,6 +9458,7 @@ cert.nuc-9ab2f72f29514af7.tougher-astonishment.ru
 cert.nuc-9b02d3321c8d4f2f.respite-blossom.ru
 cert.nuc-9b0e33e603d943b5.unforgettable-keenly.ru
 cert.nuc-9b171d36e0e74964.respite-blossom.ru
+cert.nuc-9b74577342234d0b.genuine-productive.ru
 cert.nuc-9bccbfe50231459f.unforgettable-keenly.ru
 cert.nuc-9c6569780fdc402d.unforgettable-keenly.ru
 cert.nuc-9d041a11745a4110.respite-blossom.ru
@@ -9468,6 +9481,7 @@ cert.nuc-a5adcb87a44a433b.tougher-astonishment.ru
 cert.nuc-a5f6e42df03c4558.respite-blossom.ru
 cert.nuc-a60b48a907624286.genuine-productive.ru
 cert.nuc-a6723cb4882f4510.unforgettable-keenly.ru
+cert.nuc-a7559df9d87e4d28.tougher-astonishment.ru
 cert.nuc-a76a66ba35e64e61.tougher-astonishment.ru
 cert.nuc-a7ac540c50c740ee.unforgettable-keenly.ru
 cert.nuc-a80cd037ead64978.unforgettable-keenly.ru
@@ -9519,6 +9533,7 @@ cert.nuc-c1630e71f0194fa0.genuine-productive.ru
 cert.nuc-c22154d295a54cb8.unforgettable-keenly.ru
 cert.nuc-c31d08b20a3f4b24.genuine-productive.ru
 cert.nuc-c49a684485ae4dab.unforgettable-keenly.ru
+cert.nuc-c4e3de7e3f17447e.unforgettable-keenly.ru
 cert.nuc-c602e58e611d4e62.unforgettable-keenly.ru
 cert.nuc-c667bad7c1ed4152.unforgettable-keenly.ru
 cert.nuc-c7e99d0f0bc44ca8.tougher-astonishment.ru
@@ -9956,6 +9971,7 @@ cloud.inforion.ru
 cloud.ipfran.ru
 cloud.it-sirius.ru
 cloud.kasmail.onprem.ru
+cloud.krtz.su
 cloud.kubanfarm.ru
 cloud.leslenobl.ru
 cloud.mail.kurgangrc.ru
@@ -13535,6 +13551,7 @@ hq-mailsrv-01.oaovoentorg.ru
 hq-serverlync.depfin.kirov.ru
 hq-servermail.depfin.kirov.ru
 hq.gazfond-pn.ru
+hqtd.nornik.ru
 hr-abk.ru
 hr-dev-carcass.sberbank.ru
 hr-dev-core.sberbank.ru
@@ -15047,9 +15064,11 @@ krscrb.mznso.ru
 krskstate.ru
 krtech.ru
 krtu.ru
+krtz.su
 kruti.mts.ru
 krylov-center.ru
 krym-skk.ru
+krymkvartiry.ru
 ks.dev.home.megafon.ru
 ks.home.megafon.ru
 ks.lemark.su
@@ -17001,6 +17020,7 @@ mkbs.rfaces.ru
 mkkbs.ru
 mko-grid.speechpro.com
 mkp.ru.net
+mkuros.ru
 ml-router.inference.cloud.ru
 ml.ptsecurity.ru
 mlconf.t-bank.ai
@@ -17979,6 +17999,7 @@ novoshakhtinsk.org
 novosib.tricolor.ru
 novosibirsk.sveza.ru
 novotelecom.ru
+novur.ru
 np-sr.ru
 np.content.tinkoff.ru
 npf-sng.ru
@@ -18083,6 +18104,7 @@ nuc-08c7d502db3f4f0c.profusion-nonviolence.ru
 nuc-08e115f002114f3c.profusion-nonviolence.ru
 nuc-095b7b1942c840c0.profusion-nonviolence.ru
 nuc-0aace967aaaa4eec.exult-unparalleled.ru
+nuc-0af66947000643e0.prodigiously-outstrip.ru
 nuc-0b28e84ded474d51.profusion-nonviolence.ru
 nuc-0b6305d77e7e4df4.prodigiously-outstrip.ru
 nuc-0bf7c045352d4345.exult-unparalleled.ru
@@ -18150,6 +18172,7 @@ nuc-1f9cf0b6cfaf4f49.profusion-nonviolence.ru
 nuc-1fd9515c1bcc4537.profusion-nonviolence.ru
 nuc-2001d60d774b446b.finest-recommendation.ru
 nuc-20ddded7be444687.exult-unparalleled.ru
+nuc-21c44eda99774c58.exult-unparalleled.ru
 nuc-21d16a893f1244db.finest-recommendation.ru
 nuc-228fe186e1ee4724.profusion-nonviolence.ru
 nuc-22fd0cb353274b7e.profusion-nonviolence.ru
@@ -18533,6 +18556,7 @@ nuc-a999069e6efc48ab.prodigiously-outstrip.ru
 nuc-a9dfec9b44e1492c.finest-recommendation.ru
 nuc-aa8bcec173d34e68.finest-recommendation.ru
 nuc-ab2948ff3de44b04.exult-unparalleled.ru
+nuc-ab610566b157437c.finest-recommendation.ru
 nuc-ab6af7147ee7462a.prodigiously-outstrip.ru
 nuc-ab80832812654fcc.finest-recommendation.ru
 nuc-ac2060b326d34e1b.finest-recommendation.ru
@@ -18556,6 +18580,7 @@ nuc-b0587033d8164a6c.exult-unparalleled.ru
 nuc-b129407492a141a6.exult-unparalleled.ru
 nuc-b18e620d3d684a39.exult-unparalleled.ru
 nuc-b19de5f568d7479d.exult-unparalleled.ru
+nuc-b1c1536bae1645fd.profusion-nonviolence.ru
 nuc-b1ff2a33e1c04249.prodigiously-outstrip.ru
 nuc-b217677e002746e1.finest-recommendation.ru
 nuc-b268d03b1cdf41dc.profusion-nonviolence.ru
@@ -18636,6 +18661,7 @@ nuc-cdbe6de430a44599.profusion-nonviolence.ru
 nuc-cdc891f0dc3848e8.profusion-nonviolence.ru
 nuc-cde147e239ff4a0e.profusion-nonviolence.ru
 nuc-ce06bb01a594457d.prodigiously-outstrip.ru
+nuc-ce08359a728246f5.finest-recommendation.ru
 nuc-cf5907e866b54059.exult-unparalleled.ru
 nuc-d1731bd3bbb542bb.profusion-nonviolence.ru
 nuc-d1fbced5d1c7448a.profusion-nonviolence.ru
@@ -18872,6 +18898,7 @@ office.entertext.ru
 office.finam.ru
 office.kvartplata.ru
 office.mkb.ru
+office.novur.ru
 office.pochtabank.ru
 office.psbank.ru
 office.rc.senat.sberbank.ru
@@ -19069,6 +19096,7 @@ online.otpbank.ru
 online.payment.ru
 online.pochtabank.ru
 online.profilbank.ru
+online.rbabank.ru
 online.realistbank.ru
 online.rnkofp.ru
 online.rostatus.ru
@@ -19214,6 +19242,14 @@ origin.media.s7.ru
 origin.sale.s7.ru
 origin.static.s7.ru
 origin.www.s7.ru
+origin2.b2b.cbrpay.ru
+origin2.b2c.cbrpay.ru
+origin2.c2c.cbrpay.ru
+origin2.c2g.cbrpay.ru
+origin2.qr.nspk.ru
+origin2.sub.cbdc.cbrpay.ru
+origin2.sub.nspk.ru
+origin2.web.qr.nspk.ru
 origination.ru
 orion.akbars.ru
 orionsoft.ru
@@ -20043,6 +20079,7 @@ pipeline.devtools.mng.cloud.ru
 pir.paritet.ru
 pit.deadtroll.ru
 piterglass.ru
+piuv.ru
 pixel.open-broker.ru
 pixel.rambler.ru
 pixmart.ru
@@ -20630,6 +20667,7 @@ prt.travel.yadro.com
 prt2.travel.yadro.com
 prto.ru
 pruvme.ru
+prxmx.novur.ru
 ps-rs.recfaces.ru
 ps-rs.rfaces.ru
 ps-t.recfaces.ru
@@ -20762,6 +20800,8 @@ pulse-dispatcher.mail.ru
 pulse-hcm.ru
 pulse-hr.ru
 pulse-i.vk.team
+pulse-navigation-image.cdn.tbank-online.com
+pulse-reaction-image.cdn.tbank-online.com
 pulse-streamhub.mail.ru
 pulse-w.vk.team
 pulse.alfabank.ru
@@ -21103,6 +21143,7 @@ rabota.vtb.ru
 rabotavkuzbasse.ru
 rabotavrostics.stage.digital.uni.rest
 rac.ingobank.ru
+race.novur.ru
 radar-api.middle.megafon.ru
 radar-business-rum.sberbank.ru
 radar-business.enablers.sbrf.ru
@@ -21748,6 +21789,7 @@ russia.sber.ru
 russiacalling.com
 russiacalling.ru
 russianextreme.tricolor.ru
+russianhighways.ru
 russianpost.ru
 russianspacesystems.ru
 russiawow.ru
@@ -22591,6 +22633,7 @@ set.yadro.com
 sev-tech.ru
 sev.gov.ru
 sev.speechpro.com
+sevastopol.gov.ru
 seventh-m12.asudd.net
 sever-tech.com
 sever04.ru
@@ -22854,6 +22897,7 @@ sitnikovpravo.ru
 sixth-m12.asudd.net
 sixth1-m12.asudd.net
 sixth2-m12.asudd.net
+siz.krtz.su
 sj-dev.ru
 sk-abakan.ru
 sk-akbars.ru
@@ -23898,6 +23942,7 @@ store.siaplc.ru
 store.vpn.miac74.ru
 stories.livejournal.com
 storm-sandbox-mincifry-cert.ivi.ru
+storm.novur.ru
 stormwall-pro.time-messenger.ru
 storybook.sberbuild.ru
 stp.gisoms.ffoms.gov.ru
@@ -25281,6 +25326,7 @@ uot.krtu.ru
 upay-test-zone-a.megafon.ru
 upay-test-zone-b.megafon.ru
 upbkk.ru
+upc.cbrpay.ru
 upd.mobile-test.sbrf.ru
 upd.mobile.sbrf.ru
 updater.admkonda.ru
@@ -26301,6 +26347,7 @@ widget-chat-dev.tricolor.ru
 widget-chat-fix.tricolor.ru
 widget-chat-rel.tricolor.ru
 widget-chat.tricolor.ru
+widget.cbrpay.ru
 widget.chat.msbapps.ru
 widget.chat.psbank.ru
 widget.chatdev.psbank.ru
@@ -27904,6 +27951,8 @@ www.kropssmp.ru
 www.krot.name
 www.krskstate.ru
 www.krtu.ru
+www.krtz.su
+www.krymkvartiry.ru
 www.ksamur.ru
 www.kskkaluga.ru
 www.ksp-tmr.ru
@@ -28183,6 +28232,7 @@ www.mirea.ru
 www.mironline.ru
 www.mis.pnzmed.ru
 www.mkp.ru.net
+www.mkuros.ru
 www.mmk.ru
 www.mnptes.ru
 www.mo-medsvc.ru
@@ -28337,6 +28387,7 @@ www.novatek-spgt.ru
 www.novkfo.ru
 www.novmrg.ru
 www.novoshakhtinsk.org
+www.novur.ru
 www.npf-transneft.ru
 www.npo-rtc.ru
 www.npovk.ru
@@ -29925,6 +29976,7 @@ xn--80addfq2alq.xn--p1ai
 xn--80adfbej0ceadr0m.xn--p1ai
 xn--80adfe1afdsghecpy0byh.xn--p1ai
 xn--80adgfif4ajc3e5cxc.xn--p1ai
+xn--80adtfal1aebs7gi.xn--p1ai
 xn--80ae0bp.xn--90ab2c.xn--p1ai
 xn--80ae1alafffj1i.xn--p1ai
 xn--80aeakmgi9azaci1dvg.xn--p1ai
