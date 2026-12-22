@@ -234,6 +234,7 @@
 *.alfa-plata.alfastrah.ru
 *.alfaacademzdrav.ru
 *.alfacapital.ru
+*.alfaforex.ru
 *.alfagen.alfabank.ru
 *.alfanpf.ru
 *.alfapolis.ru
@@ -448,6 +449,7 @@
 *.autorambler.ru
 *.autosite.web-staging.2gis.ru
 *.autourist72.ru
+*.ava-pre.ecopass.adc.spb.ru
 *.avangard.ru
 *.avantele.com
 *.avatars.rambler.ru
@@ -1399,6 +1401,7 @@
 *.ecar-airbus.ru
 *.ecert.gov.ru
 *.echd.ru
+*.eco-pre.ecopass.adc.spb.ru
 *.ecocat.biz
 *.ecom-bank.ozon.ru
 *.ecom-plus.ru
@@ -2191,6 +2194,7 @@
 *.intelkom.pro
 *.intercomp.ru
 *.intercompglobal.com
+*.interi-sk.ru
 *.internal.myteam.mail.ru
 *.internal.ntv.ru
 *.internal.sberdevices.ru
@@ -2757,6 +2761,7 @@
 *.meatterminal.ru
 *.mechel.com
 *.mechel.ru
+*.mechtallion.ru
 *.med-to.ru
 *.med.21-school.ru
 *.medexpress.ru
@@ -4934,6 +4939,7 @@
 *.students.21-school.ru
 *.study.vk.team
 *.stw.21-school.ru
+*.stz-fmba.ru
 *.su-test.ru
 *.sudasuda.ru
 *.sudir.mos.ru
@@ -5747,6 +5753,7 @@
 *.x-msg.ru
 *.x.sberauto.com
 *.xmail.ru
+*.xn----7sbaa0aaqzcnccjh5a4a1dxgrch.xn--p1ai
 *.xn----7sbaaabg3empormehdn6b2j3b.xn--p1ai
 *.xn----7sbabas4ajkhfocclk9d3cvfsa.xn--p1ai
 *.xn----7sbabhdckja7bfh9aphepfgihj.xn--p1ai
@@ -5847,6 +5854,7 @@
 *.xn--80ajbsejhbghgf4a.xn--p1ai
 *.xn--80ajghhoc2aj1c8b.xn--p1ai
 *.xn--80ajjcnbcfefyhq1p.xn--p1ai
+*.xn--80ajklacmh5a3c.xn--p1ai
 *.xn--80akcrghjp.xn--p1ai
 *.xn--80akofvok.xn--p1ai
 *.xn--80akxamidgr5f.xn--p1ai
@@ -6050,6 +6058,7 @@
 1c-aub.yadro.com
 1c-base-out.yadro.com
 1c-base.yadro.com
+1c-bases-mi.yadro.com
 1c-cabinet.ru
 1c-customers-test.sberbank-service.ru
 1c-customers.sberbank-service.ru
@@ -6065,6 +6074,7 @@
 1c-hrm-test.yadro.com
 1c-hrm.ru
 1c-hrm.yadro.com
+1c-outside-yms.yadro.com
 1c-srv.akiselev.group
 1c-wms-bom.yadro.com
 1c-wms-tom.yadro.com
@@ -6254,6 +6264,7 @@
 69.rospotrebnadzor.ru
 6ma.ahml.ru
 70.rospotrebnadzor.ru
+71.rospotrebnadzor.ru
 72.rospotrebnadzor.ru
 72to.ru
 73.rospotrebnadzor.ru
@@ -6805,6 +6816,7 @@ alfacapital.time-messenger.ru
 alfacrypto.nso.ru
 alfadirect.ru
 alfadisk.alfabank.ru
+alfaforex.ru
 alfafuture.ru
 alfagen.alfabank.ru
 alfaglobal-test.alfabank.ru
@@ -7464,6 +7476,7 @@ assistant.sberbankins.ru
 assistant.veb.ru
 ast-ins.ru
 ast.sber.ru
+ast.svgc.ru
 astais.ru
 astcsm.ru
 asterisk54.nso.ru
@@ -7527,6 +7540,7 @@ ats.domru.ru
 atsaero.ru
 atsenergo.ru
 attachmail.ru
+attachment.owa.svgc.ru
 attachments.mailsrv.s7.ru
 attachments.post.c-k.ru
 attachments.post.cstream.ru
@@ -7950,6 +7964,7 @@ autodiscover.storage.contrada-capital.ru
 autodiscover.storage.investekspert.ru
 autodiscover.storage.sovcombank-am.ru
 autodiscover.storage.sovcombank.ru
+autodiscover.svgc.ru
 autodiscover.tebs.sovcombank.ru
 autodiscover.techdobro.ru
 autodiscover.tehnologiidobra.ru
@@ -8023,6 +8038,7 @@ av.deltacredit.ru
 av.expobank.ru
 av.ntv.ru
 av.uwca.ru
+ava-pre.ecopass.adc.spb.ru
 avangard.ru
 avantele.com
 avatar.vtb.ru
@@ -9052,6 +9068,8 @@ cdn-clips.music.mts.ru
 cdn-deg.mos.ru
 cdn-ec.tf39besndbx.com
 cdn-hub.test-middle.megafon.ru
+cdn-i2-tst.abr.ru
+cdn-i2.abr.ru
 cdn-investor-psi.sberbank.ru
 cdn-investor.sberbank.ru
 cdn-mobile-nuc.alfastrah.ru
@@ -9360,6 +9378,7 @@ cert.nuc-54cb315ce1bc4ad1.unforgettable-keenly.ru
 cert.nuc-563a3dff9fe54abc.genuine-productive.ru
 cert.nuc-56c3ac0adee94de6.genuine-productive.ru
 cert.nuc-57101698aaa44d25.unforgettable-keenly.ru
+cert.nuc-5742afcc1c9848e8.tougher-astonishment.ru
 cert.nuc-5862c26cbfc84f2e.tougher-astonishment.ru
 cert.nuc-597da324f52c46c0.respite-blossom.ru
 cert.nuc-5b52aee620ee4ac5.genuine-productive.ru
@@ -9391,6 +9410,7 @@ cert.nuc-67f11b4ab3fb4162.respite-blossom.ru
 cert.nuc-6890a141f4b14d44.tougher-astonishment.ru
 cert.nuc-6a171b389832477b.tougher-astonishment.ru
 cert.nuc-6a690003f4cf4be1.genuine-productive.ru
+cert.nuc-6abb73427b294a52.unforgettable-keenly.ru
 cert.nuc-6b1f4d1b10a44139.unforgettable-keenly.ru
 cert.nuc-6b3e7c805b7a4212.respite-blossom.ru
 cert.nuc-6b532c1d3b6f476e.tougher-astonishment.ru
@@ -9424,6 +9444,7 @@ cert.nuc-7ad330a4d8974ce6.respite-blossom.ru
 cert.nuc-7afab4f855c74dde.tougher-astonishment.ru
 cert.nuc-7b1ade51fbf7433f.unforgettable-keenly.ru
 cert.nuc-7bc675198f6743d7.enthusiastic-delighted.online
+cert.nuc-7c559488fc914102.unforgettable-keenly.ru
 cert.nuc-7d16b200da66499c.tougher-astonishment.ru
 cert.nuc-7dc9768971ea4e48.respite-blossom.ru
 cert.nuc-7ddb1c34381541af.unforgettable-keenly.ru
@@ -9451,6 +9472,7 @@ cert.nuc-879b84083c534cbd.unforgettable-keenly.ru
 cert.nuc-879de3576eee494d.respite-blossom.ru
 cert.nuc-89507e332fa24f69.respite-blossom.ru
 cert.nuc-89ec9649a5b04f33.tougher-astonishment.ru
+cert.nuc-8a315dbc31584aa5.genuine-productive.ru
 cert.nuc-8a7eda9ea7a6421e.tougher-astonishment.ru
 cert.nuc-8ab244b4a5f04296.tougher-astonishment.ru
 cert.nuc-8b54ac5f20394db3.tougher-astonishment.ru
@@ -10019,6 +10041,7 @@ cloud.save-memory.ru
 cloud.shvabe.com
 cloud.soc-volga.ru
 cloud.spbfsb.ru
+cloud.svgc.ru
 cloud.threee.ru
 cloud.tigersoft.ru
 cloud.tricolor.ru
@@ -10754,6 +10777,7 @@ dbo-auth.mkb.ru
 dbo-dengi.online
 dbo-dev.autofinancebank.ru
 dbo-sme-entity-web-test.mtsbank.ru
+dbo-test.nrb.ru
 dbo-test.veb.ru
 dbo-zemcombank.ru
 dbo.alnairao.ru
@@ -11291,6 +11315,7 @@ disk.astralinux.ru
 disk.cyberkoalastudios.com
 disk.dev.ls.ru
 disk.ls.ru
+disk.niiph.ru
 disk.open.ru
 disk.sber.ru
 disk.stage.ls.ru
@@ -11700,6 +11725,7 @@ echat-tst.sberbankins.ru
 echat.sberbankins.ru
 echd.ru
 echo.omk.ru
+eco-pre.ecopass.adc.spb.ru
 eco.koshelek.app
 ecocat.biz
 ecolant.net
@@ -12432,6 +12458,7 @@ fguzmo.ru
 fgws-gw-openfapi-dbosmb-gost-lb.vtb.ru
 fgws-gw-openfapi-dbosmb-lb.vtb.ru
 fhd.gov-murman.ru
+fhd.stz-fmba.ru
 fi-acc.sberbank.ru
 ficto.ru
 fifth-m12.asudd.net
@@ -12534,6 +12561,7 @@ fkr26.ru
 fkr38.ru
 fl-shop.ru
 fl.aversbank.ru
+fl.ndb24.ru
 flamp.ru
 flecs.alfabank.ru
 fleetly.kamaz.ru
@@ -12949,6 +12977,7 @@ giotek.ru
 girc.spb.ru
 gis-sc.krasnodar.ru
 gis.gov.ru
+gis.svgc.ru
 gisarchive.nso.ru
 giskaluga.ru
 gisogd.04gov.ru
@@ -14053,6 +14082,7 @@ iiot-kids.istokmw.ru
 iiot.gov.ru
 iitrust.ru
 iiun.ru
+ik.alfastrah.ru
 ik.plagate.ru
 ikac.ru
 ikar-eng.ru
@@ -14261,6 +14291,7 @@ interbank.tkbbank.ru
 intercomp.ru
 intercompglobal.com
 interfax.tech
+interi-sk.ru
 internal.myteam.mail.ru
 internal.ntv.ru
 internal.stage.jump.taxi
@@ -15443,6 +15474,7 @@ lk.bcs.ru
 lk.bcslife.ru
 lk.bi.zone
 lk.car.bistrodengi.ru
+lk.career.rshb.ru
 lk.catalog.technomoscow.ru
 lk.cloud.megafon.ru
 lk.css-rzd.ru
@@ -15508,6 +15540,7 @@ lk.spb.mts.ru
 lk.studolymp.gazprom.ru
 lk.stv.mts.ru
 lk.sveza.com
+lk.svgc.ru
 lk.svm.psb.services
 lk.szavoz.gov.ru
 lk.tesk.su
@@ -15743,6 +15776,7 @@ lvls.ru
 lvrd.speechpro.com
 lycey488.ru
 lykoptika.ru
+lync-ws.svgc.ru
 lync.depfin.kirov.ru
 lync.domru.ru
 lync.expobank.ru
@@ -16351,6 +16385,7 @@ mail.storage.contrada-capital.ru
 mail.storage.investekspert.ru
 mail.storage.sovcombank-am.ru
 mail.storage.sovcombank.ru
+mail.stz-fmba.ru
 mail.sv-e.ru
 mail.szd.stcnet.ru
 mail.tbki.ru
@@ -16727,6 +16762,7 @@ mec.services.ocs.ru
 mech-belka.io
 mechel.com
 mechel.ru
+mechtallion.ru
 med-to.ru
 med-vdk.ru
 med.21-school.ru
@@ -16789,6 +16825,7 @@ meet.omk.ru
 meet.rosneft.ru
 meet.sberleasing.ru
 meet.shvabe.com
+meet.svgc.ru
 meet.tricolor.ru
 meet.uralsib.ru
 meet.uwca.ru
@@ -18422,6 +18459,7 @@ nuc-663ebb719fa64945.exult-unparalleled.ru
 nuc-66e54d195a1f48bb.exult-unparalleled.ru
 nuc-67018ea8f4ca458d.finest-recommendation.ru
 nuc-6705f517924543db.finest-recommendation.ru
+nuc-6713acc776274bb5.exult-unparalleled.ru
 nuc-671990bb343f45fc.prodigiously-outstrip.ru
 nuc-676a923722ce4ae1.profusion-nonviolence.ru
 nuc-679fe2cfcac44a64.finest-recommendation.ru
@@ -18553,6 +18591,7 @@ nuc-9211af2385004977.exult-unparalleled.ru
 nuc-92e223fcde1f4d03.exult-unparalleled.ru
 nuc-9394bdf51b624cfb.profusion-nonviolence.ru
 nuc-94115d23f95443c7.profusion-nonviolence.ru
+nuc-9512d4885840481a.prodigiously-outstrip.ru
 nuc-9616d772ef614cc4.exult-unparalleled.ru
 nuc-9690f40d90784348.exult-unparalleled.ru
 nuc-96cf519dae9b4812.profusion-nonviolence.ru
@@ -18564,6 +18603,7 @@ nuc-9ab99b1c142640b0.profusion-nonviolence.ru
 nuc-9ad21476c8c54e7b.finest-recommendation.ru
 nuc-9af5d00e5fa94767.profusion-nonviolence.ru
 nuc-9afc5425150946de.profusion-nonviolence.ru
+nuc-9b11176635114eef.exult-unparalleled.ru
 nuc-9b643877d2f14d33.finest-recommendation.ru
 nuc-9b724fa0c2794e92.exult-unparalleled.ru
 nuc-9b8e94de05f9488d.exult-unparalleled.ru
@@ -18677,6 +18717,7 @@ nuc-c0a19f717df34eb6.profusion-nonviolence.ru
 nuc-c1026584fe4d46d1.exult-unparalleled.ru
 nuc-c1280172d0594ea0.prodigiously-outstrip.ru
 nuc-c17d1ccfc6b14013.profusion-nonviolence.ru
+nuc-c1defa50c19c48bc.prodigiously-outstrip.ru
 nuc-c1e6e82fc2cb43c3.finest-recommendation.ru
 nuc-c23d233898a64e02.finest-recommendation.ru
 nuc-c2e825f48c534aa7.profusion-nonviolence.ru
@@ -19207,6 +19248,7 @@ oos.modulbank.ru
 oos.mts.ru
 oos.mtsbank.ru
 oos.sberbank.ru
+oos.svgc.ru
 oossp.magnit.ru
 op.spb.ru
 oparina4.ru
@@ -19299,6 +19341,7 @@ origin.ibe.s7.ru
 origin.marketplace.s7.ru
 origin.media.s7.ru
 origin.sale.s7.ru
+origin.static.mia.cbrpay.ru
 origin.static.s7.ru
 origin.www.s7.ru
 origin2.b2b.cbrpay.ru
@@ -19607,6 +19650,7 @@ owa.storage.contrada-capital.ru
 owa.storage.investekspert.ru
 owa.storage.sovcombank-am.ru
 owa.storage.sovcombank.ru
+owa.svgc.ru
 owa.tebs.sovcombank.ru
 owa.techdobro.ru
 owa.tehnologiidobra.ru
@@ -19756,6 +19800,7 @@ pages.sca.ad-tech.ru
 pages.web3tech.ru
 pakhonin.ru
 palacesquare.rambler.ru
+pam.svgc.ru
 pam.thehrp.ru
 panda.mgn-city.ru
 panel-b2x.megafon.ru
@@ -21325,6 +21370,8 @@ rdp-d.mtsbank.ru
 rdp-v.mtsbank.ru
 rdp.lemark.su
 rdp.mtsbank.ru
+rdp.svgc.ru
+rdp2.svgc.ru
 rds.otpbank.ru
 rdsgw.otpbank.ru
 read.email.mtsbank.ru
@@ -21529,6 +21576,7 @@ rgis.krasnodar.ru
 rgis.rk.gov.ru
 rgis.spb.ru
 rgk-aero.ru
+rgk-rso.ru
 rgs.ru
 rgsmuseum.ru
 rgvarchive.ru
@@ -22158,6 +22206,7 @@ sber-zvuk.com
 sber.bank.in
 sber.echo-games.ru
 sber.education
+sber.mailvrn.ru
 sber.me
 sber.pro
 sber.profteh.com
@@ -22703,6 +22752,7 @@ sev-tech.ru
 sev.gov.ru
 sev.speechpro.com
 sevastopol.gov.ru
+sevastravel.ru
 seventh-m12.asudd.net
 sever-tech.com
 sever04.ru
@@ -22929,6 +22979,7 @@ sip.stalaris.ru
 sip.stallect.ru
 sip.stpr.ru
 sip.surgutneftegas.ru
+sip.svgc.ru
 sip.trubodetal.ru
 sip.uwca.ru
 sip.vcs.deltacredit.ru
@@ -23476,6 +23527,7 @@ sportmaster.ru
 sportrezerv24.ru
 sportryadom.ru
 sportsdzen.ru
+sportslottery.ru
 spost.sberbank.ru
 spotu.gazprom.ru
 spp.alfabank.ru
@@ -23483,6 +23535,7 @@ sppchel.rspp.ru
 sppkk.rspp.ru
 sppno.rspp.ru
 sppt.alfabank.ru
+spr.stz-fmba.ru
 sprintoffer.yadro.com
 sprosi.domrf.ru
 sprut.magnit.ru
@@ -23798,6 +23851,7 @@ stage.zk.knd.mosreg.ru
 stage.zkh-kontur.mosreg.ru
 stage2.nspd.rosreestr.gov.ru
 staging-apigw.kion.ru
+staging-app-test.k.avito.ru
 staging.mgw.kion.ru
 staging.mgw.mts.ru
 staging.monitoring.mosreg.ru
@@ -24073,6 +24127,7 @@ stv-dealer.mts.ru
 stv-eshop.mts.ru
 stv.mts.ru
 stw.21-school.ru
+stz-fmba.ru
 su-test.ru
 subscribe.info.sberbank.ru
 subscriptions-grpc.key.rt.ru
@@ -24158,6 +24213,7 @@ svetofor.proton-orel.ru
 svetsrcn.stv.socinfo.ru
 sveza.com
 sveza.ru
+svgc.ru
 svision.tornado.ru
 svistuhinskiy-centr.stv.socinfo.ru
 svkexpress.ru
@@ -25863,6 +25919,7 @@ vks.omsomsk.ru
 vks.roadkursk.ru
 vks.rosreestr.gov.ru
 vks.rshb.ru
+vks.svgc.ru
 vks.triniti.ru
 vkteam.ru
 vkteams.rosseti-ural.ru
@@ -26073,6 +26130,7 @@ vpn.russianpost.ru
 vpn.russitabank.ru
 vpn.sber.ru
 vpn.seller.ad-tech.ru
+vpn.svgc.ru
 vpn.thbank.ru
 vpn.tkbip.ru
 vpn.toyotafs.ru
@@ -26130,6 +26188,7 @@ vsemrabota.ru
 vsemrabotawb.ru
 vseplatezhi.ru
 vsgi.ru
+vsgs.mkb.ru
 vsice.ru
 vsk-inspection.trueengineering.ru
 vsk.ru
@@ -26729,6 +26788,7 @@ www.62.rospotrebnadzor.ru
 www.65.rospotrebnadzor.ru
 www.69.rospotrebnadzor.ru
 www.70.rospotrebnadzor.ru
+www.71.rospotrebnadzor.ru
 www.72.rospotrebnadzor.ru
 www.73.rospotrebnadzor.ru
 www.7304488.ru
@@ -27838,6 +27898,7 @@ www.ift.ad-tech.ru
 www.ift.pga.gazprombank.ru
 www.igcpc.ru
 www.igps.ru
+www.ik.alfastrah.ru
 www.ikac.ru
 www.ikar-tech.ru
 www.ikarcenter.com
@@ -29067,6 +29128,7 @@ www.school-134.ru
 www.school-orphan.ru
 www.school12-61.ru
 www.school40-shakhty.ru
+www.school94.ru
 www.schools.glolime.ru
 www.scpv.ru
 www.sd-wan.rt.ru
@@ -29250,6 +29312,7 @@ www.spn.sinara-finance.ru
 www.sportclub24.ru
 www.sportigraklgd.ru
 www.sportrezerv24.ru
+www.sportslottery.ru
 www.spotu.gazprom.ru
 www.sppt.alfabank.ru
 www.spsc.ru
@@ -29308,6 +29371,7 @@ www.stavminprom.ru
 www.stavregion.ru
 www.stavropolarena.ru
 www.stavzags.ru
+www.stcnet.ru
 www.stomatology-kmv26.ru
 www.stomatrk.ru
 www.storage-wallet-test.mdigital.ru
@@ -29329,6 +29393,7 @@ www.students.rosseti-lenenergo.ru
 www.studolymp.gazprom.ru
 www.stv.mts.ru
 www.stw.21-school.ru
+www.stz-fmba.ru
 www.superjob.ru
 www.support.sbertech.ru
 www.surcrb.ru
@@ -29343,6 +29408,7 @@ www.svc.iptv.rt.ru
 www.svclient.ru
 www.sveza.com
 www.sveza.ru
+www.svgc.ru
 www.swimschool.moscow
 www.swtmedia.ru
 www.synt.vacr.vtb.ru
@@ -29884,6 +29950,7 @@ xml-online.spasibobonus.ru
 xmpp.expobank.ru
 xn-----6kcac3atcmgyh7di1b.xn--80aafclckjcqurgbdjcpde4b.xn--p1ai
 xn-----7kcgdlfd3dhry1h.xn--p1ai
+xn----7sbaa0aaqzcnccjh5a4a1dxgrch.xn--p1ai
 xn----7sbaaabg3empormehdn6b2j3b.xn--p1ai
 xn----7sbabas4ajkhfocclk9d3cvfsa.xn--p1ai
 xn----7sbabgkcfy0anwjbja7a.xn--p1ai
@@ -30090,6 +30157,7 @@ xn--80ajghhoc2aj1c8b.xn--p1ai
 xn--80ajijsfw.xn--d1aqf.xn--p1ai
 xn--80ajj9a.xn--39-dlcej5afybuehh.xn--p1ai
 xn--80ajjcnbcfefyhq1p.xn--p1ai
+xn--80ajklacmh5a3c.xn--p1ai
 xn--80akakmejco9a.xn--p1ai
 xn--80akcrghjp.xn--p1ai
 xn--80akhbyjw.xn--d1acj3b
