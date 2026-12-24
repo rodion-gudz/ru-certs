@@ -346,6 +346,7 @@ arsvo.ru
 artamonovigor.ru
 artek.org
 artelle.space
+arti-go.ru
 artns.ru
 artsroom.ru
 artyomk.ru
@@ -778,6 +779,7 @@ cifra-bank.io
 cifra-bank.ru
 cifra-broker.io
 cifra-broker.ru
+cifra.app
 cifra.cloud
 cifra.group
 cifra.works
@@ -1903,6 +1905,7 @@ informlaw.ru
 informseti.ru
 informsreda.com
 infosysco.ru
+infotecs.ru
 infoteh.ooo
 infotehdc.ru
 infowatch.com
@@ -2276,6 +2279,7 @@ kubzan.ru
 kuizo.ru
 kulsmi.ru
 kultura.press
+kumz.ru
 kuper.ru
 kupibilet70.ru
 kurgangrc.ru
@@ -4054,6 +4058,7 @@ scac.ru
 scb-life.ru
 scb-vdi.ru
 scb.im
+scb.ru
 scc-nsk.ru
 scf-fesco.tech
 scf-group.ru
@@ -4454,6 +4459,7 @@ stalaris.ru
 stalcom.com
 stallect.ru
 stalsmt.ru
+stan99.ru
 standoff365.com
 stanki.ru
 stankin.ru
@@ -5388,6 +5394,7 @@ xn--40-6kclk1btailw.xn--p1ai
 xn--40-6kcmpkc3e.xn--p1ai
 xn--42-6kcadhwnl3cfdx.xn--p1ai
 xn--43--8cd3cgu2f.xn--p1ai
+xn--48-6kc5azab2at2e.xn--p1ai
 xn--60-mlchqecubacb0c9cze.xn--p1ai
 xn--64-6kcazfomo9bwd5o.xn--p1ai
 xn--64-6kcpagh6a5aakqg5e.xn--p1ai
