@@ -75,6 +75,7 @@ aaz.su
 abakanenergo.ru
 abakanvodokanal.ru
 abank.ru
+abcapital.ru
 abcconsulting.ru
 abmosk.ru
 abr.ru
@@ -4414,6 +4415,7 @@ speedtest.ru
 spimex.com
 spimex.ru
 spoarktika.ru
+sport-express.ru
 sport1tv.ru
 sport24.cloud
 sportclub24.ru

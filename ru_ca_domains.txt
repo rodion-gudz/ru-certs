@@ -79,6 +79,7 @@
 *.abakanenergo.ru
 *.abakanvodokanal.ru
 *.abbdoc.akbars.ru
+*.abcapital.ru
 *.abcconsulting.ru
 *.abmosk.ru
 *.abr.ru
@@ -185,10 +186,12 @@
 *.ai-proxy.vk.team
 *.ai-vesna.ru
 *.ai.cloud.ru
+*.ai.dev.akbars.ru
 *.ai.gov.ru
 *.ai.ibs.ru
 *.ai.kion.ru
 *.ai.nsud.gosuslugi.ru
+*.ai.prod.akbars.ru
 *.ai.yadro.com
 *.ai72.ru
 *.aiandhit.ru
@@ -4680,6 +4683,7 @@
 *.spimex.ru
 *.spo.asurso.ru
 *.spoarktika.ru
+*.sport-express.ru
 *.sport.api.vkvideo.cs7777.vk.com
 *.sport.api.vkvideo.cs7777.vk.ru
 *.sport.api.vkvideo.tau.vk.com
@@ -5454,6 +5458,7 @@
 *.vbudushee.ru
 *.vc.videos.livejournal.com
 *.vcs.gazprom.ru
+*.vcs.rt.ru
 *.vdc.b2b.domru.ru
 *.vdi.cloud.ru
 *.vditrade.moex.com
@@ -6342,6 +6347,7 @@ abanktest.ingobank.ru
 abbdoc.akbars.ru
 abc.t-boys.ru
 abcabc.t-boys.ru
+abcapital.ru
 abcb.alfastrah.ru
 abcconsulting.ru
 abcd.t-boys.ru
@@ -6546,6 +6552,7 @@ admin-ui-am-stage.dev.astra-monitoring.astralinux.ru
 admin-ui-am-test.dev.astra-monitoring.astralinux.ru
 admin-video.tricolor.ru
 admin-videocorp.tricolor.ru
+admin-wikidata.cogmodel.mipt.ru
 admin.artamonovigor.ru
 admin.bcs-bank.ru
 admin.bi.sdp.sber.ru
@@ -7616,6 +7623,7 @@ auth.app-assistent.open.ru
 auth.app.grunwald.ru
 auth.avangard.ru
 auth.ba.ru.net
+auth.cogmodel.mipt.ru
 auth.demo-inspector.gosuslugi.ru
 auth.demo1.hycl.ru
 auth.demo2.hycl.ru
@@ -9291,6 +9299,7 @@ cert.nuc-0f4b3f4a2c884da5.unforgettable-keenly.ru
 cert.nuc-0fec5c55b5c645c3.respite-blossom.ru
 cert.nuc-101919dbd39d4980.unforgettable-keenly.ru
 cert.nuc-102230ecf00e44c4.respite-blossom.ru
+cert.nuc-1057319dbc2b4753.unforgettable-keenly.ru
 cert.nuc-15772d7b502b44a5.unforgettable-keenly.ru
 cert.nuc-1585f893a8db4c93.unforgettable-keenly.ru
 cert.nuc-166025da8838403a.tougher-astonishment.ru
@@ -9530,6 +9539,7 @@ cert.nuc-9311bd97606f4f5c.tougher-astonishment.ru
 cert.nuc-93bf06b6b36a4a5b.unforgettable-keenly.ru
 cert.nuc-95d448c5cb234f4d.unforgettable-keenly.ru
 cert.nuc-97331ffc47774ffd.genuine-productive.ru
+cert.nuc-984b91924fc74b5d.tougher-astonishment.ru
 cert.nuc-9913feb815c24451.respite-blossom.ru
 cert.nuc-991df2cf17e64953.tougher-astonishment.ru
 cert.nuc-998f379dd35d44d2.respite-blossom.ru
@@ -9618,6 +9628,7 @@ cert.nuc-c49a684485ae4dab.unforgettable-keenly.ru
 cert.nuc-c4e3de7e3f17447e.unforgettable-keenly.ru
 cert.nuc-c602e58e611d4e62.unforgettable-keenly.ru
 cert.nuc-c667bad7c1ed4152.unforgettable-keenly.ru
+cert.nuc-c7692e8c4e3046ae.unforgettable-keenly.ru
 cert.nuc-c7e99d0f0bc44ca8.tougher-astonishment.ru
 cert.nuc-c80ffd95198c44e0.unforgettable-keenly.ru
 cert.nuc-c829326bff3b4051.unforgettable-keenly.ru
@@ -10192,6 +10203,7 @@ code.tricolor.ru
 codearts.ru-moscow-1.hc.cloud.ru
 codeofreliability.sberuniversity.online
 coder.eye.salute.ru
+cogmodel.mipt.ru
 coin.qtom.ru
 coins.rshb.ru
 col-open.ris61edu.ru
@@ -13050,6 +13062,7 @@ git.ba.ru.net
 git.cc.linuxtesting.ru
 git.ci.legalbpm.sberpravo.ru
 git.ci.sberpravo.ru
+git.cogmodel.mipt.ru
 git.demo.sberpravo.ru
 git.demo2.sberpravo.ru
 git.dev.sberpravo.ru
@@ -14733,6 +14746,7 @@ join.bspb.ru
 join.kamaz.ru
 join.kk.bank
 join.megafon.ru
+join.msk.scf-group.ru
 join.mts.ru
 join.rencredit.ru
 join.rosseti-ural.ru
@@ -16889,6 +16903,7 @@ meet.fc-zenit.ru
 meet.gazeks.com
 meet.ingos.ru
 meet.megafon.ru
+meet.msk.scf-group.ru
 meet.ntv.ru
 meet.omk.ru
 meet.rosneft.ru
@@ -17524,6 +17539,7 @@ msk.cloud.vk.ru
 msk.inforion.ru
 msk.infteh.ru
 msk.kamaz.ru
+msk.scf-group.ru
 msk.tricolor.ru
 msk.vmeda.mil.ru
 msk.vmeda.old.mil.ru
@@ -18275,6 +18291,7 @@ nuc-10664884d834476a.finest-recommendation.ru
 nuc-109440aeeb2643b5.finest-recommendation.ru
 nuc-10c3fc4353bc46b3.prodigiously-outstrip.ru
 nuc-10c7169560cf4519.profusion-nonviolence.ru
+nuc-10caf266732a4afe.prodigiously-outstrip.ru
 nuc-10f24a8af439469e.finest-recommendation.ru
 nuc-1149f886ab8443b9.exult-unparalleled.ru
 nuc-121d1adff2e047eb.exult-unparalleled.ru
@@ -18307,6 +18324,7 @@ nuc-1c0c835421044021.profusion-nonviolence.ru
 nuc-1c4ec5f60adf49aa.prodigiously-outstrip.ru
 nuc-1ca8bc37e8074eb8.finest-recommendation.ru
 nuc-1cde812f139740e0.exult-unparalleled.ru
+nuc-1cf1995d95d44a82.exult-unparalleled.ru
 nuc-1d0da23417b74b21.finest-recommendation.ru
 nuc-1d0e4adaf2534b83.profusion-nonviolence.ru
 nuc-1d37727ede604a94.finest-recommendation.ru
@@ -18545,6 +18563,7 @@ nuc-63d16b4347854fe3.exult-unparalleled.ru
 nuc-63e9cae5c21f47b0.exult-unparalleled.ru
 nuc-65ac81ee21b846ed.finest-recommendation.ru
 nuc-65bec3e331224293.exult-unparalleled.ru
+nuc-65f59c47dc344b77.prodigiously-outstrip.ru
 nuc-663ebb719fa64945.exult-unparalleled.ru
 nuc-66e54d195a1f48bb.exult-unparalleled.ru
 nuc-67018ea8f4ca458d.finest-recommendation.ru
@@ -18574,6 +18593,7 @@ nuc-6bda53f34ebd457f.exult-unparalleled.ru
 nuc-6c62a2bf8ab84a5c.prodigiously-outstrip.ru
 nuc-6d5ee37fd0fc4980.finest-recommendation.ru
 nuc-6d6ed7ab930245e4.profusion-nonviolence.ru
+nuc-6dafd0f163be45e3.prodigiously-outstrip.ru
 nuc-6dd178a5cb0b484e.profusion-nonviolence.ru
 nuc-6e3c5bfe088746e2.prodigiously-outstrip.ru
 nuc-6e41e58ddc624b46.exult-unparalleled.ru
@@ -18686,6 +18706,8 @@ nuc-92e223fcde1f4d03.exult-unparalleled.ru
 nuc-9394bdf51b624cfb.profusion-nonviolence.ru
 nuc-94115d23f95443c7.profusion-nonviolence.ru
 nuc-9512d4885840481a.prodigiously-outstrip.ru
+nuc-9590b75d89794d1c.profusion-nonviolence.ru
+nuc-959897e80ac54122.profusion-nonviolence.ru
 nuc-9616d772ef614cc4.exult-unparalleled.ru
 nuc-9690f40d90784348.exult-unparalleled.ru
 nuc-96cf519dae9b4812.profusion-nonviolence.ru
@@ -18704,6 +18726,7 @@ nuc-9b724fa0c2794e92.exult-unparalleled.ru
 nuc-9b8e94de05f9488d.exult-unparalleled.ru
 nuc-9c505fcfce8e405a.finest-recommendation.ru
 nuc-9ca57e9f8c9e4541.profusion-nonviolence.ru
+nuc-9ea0e0cdacdd450d.prodigiously-outstrip.ru
 nuc-9ea2867079524026.profusion-nonviolence.ru
 nuc-9ed403488d544e25.prodigiously-outstrip.ru
 nuc-9f052a2db8a249b1.finest-recommendation.ru
@@ -18750,6 +18773,7 @@ nuc-ac2060b326d34e1b.finest-recommendation.ru
 nuc-ac29419495cf46f5.exult-unparalleled.ru
 nuc-ac7f0080e5824644.profusion-nonviolence.ru
 nuc-aca67c7855de4d21.exult-unparalleled.ru
+nuc-ace04fe2800d4074.prodigiously-outstrip.ru
 nuc-ace9d5d288e843f3.exult-unparalleled.ru
 nuc-acme.voskhod.ru
 nuc-ad1b43d2a81d4ffe.prodigiously-outstrip.ru
@@ -18785,6 +18809,7 @@ nuc-b622702c15934216.finest-recommendation.ru
 nuc-b6d901e4777d4e93.finest-recommendation.ru
 nuc-b6dab551ec7b44e9.exult-unparalleled.ru
 nuc-b82ad19a23004272.prodigiously-outstrip.ru
+nuc-b842a90234b248e0.exult-unparalleled.ru
 nuc-b91e492a9f914964.exult-unparalleled.ru
 nuc-b92724e4e7ad4b8c.prodigiously-outstrip.ru
 nuc-b9accb8674e34c9f.profusion-nonviolence.ru
@@ -21108,7 +21133,9 @@ pw.domrfbank.ru
 pw.mail.ru
 pw.sscdomrf.ru
 pwa-nuc.alfastrah.ru
+pwa-test.akbars.ru
 pwa-vip.sberbank.ru
+pwa.akbars.ru
 pwa.alfastrah.ru
 pwa.bspb.ru
 pwa.hr-dev.sberbank.ru
@@ -22561,6 +22588,9 @@ scdriveoos.magnit.ru
 sce.uec-saturn.ru
 scep-gateway.sberdevices.ru
 scf.alfabank.ru
+scfexpe1.msk.scf-group.ru
+scfexpe2.msk.scf-group.ru
+scfexpeclust.msk.scf-group.ru
 sch435.ru
 sch435.spb.ru
 school-134.ru
@@ -23632,6 +23662,7 @@ spoarktika.ru
 spok359.megafon.ru
 spokdealer.megafon.ru
 spokdealer2.megafon.ru
+sport-express.ru
 sport.m.vkvideo.cs7777.vk.com
 sport.mail.ru
 sport.sbt.msk.ru
@@ -24607,6 +24638,7 @@ team-shop.absolutbank.ru
 team-test.absolutbank.ru
 team.absolutbank.ru
 team.centrinvest.ru
+team.cogmodel.mipt.ru
 team.vk.company.ru
 team2.absolutbank.ru
 teamid.sber.ru
@@ -25097,6 +25129,7 @@ tls-ios.open.ru
 tls-pc.open.ru
 tls-tablet.open.ru
 tls-test.baza.io
+tls-test.cogmodel.mipt.ru
 tls.illumined.ru
 tls2.ru
 tm.lenta.com
@@ -25227,6 +25260,7 @@ trade.sberbank-cib.ru
 trade.sberbank.ru
 tradeint.alfadirect.ru
 trading.alfabank.ru
+traefik.cogmodel.mipt.ru
 training.flypobeda.ru
 trans.sevstar.net
 transcapital.com
@@ -25839,6 +25873,7 @@ vcs.deltacredit.ru
 vcs.demo-inspector.gosuslugi.ru
 vcs.dzo-sbercom.sberbank.ru
 vcs.gazsvyaz.gazprom.ru
+vcs.rt.ru
 vcs.surp01.ru
 vcs.tgc11.ru
 vcs.tgk11.com
@@ -26653,6 +26688,7 @@ wifire.megafon.ru
 wiki-sibiriada.ru
 wiki.astralinux.ru
 wiki.cloud.ru
+wiki.cogmodel.mipt.ru
 wiki.petprojects1.ru
 wiki.private.t1.cloud
 wiki.sberbank-service.ru
@@ -26661,6 +26697,7 @@ wiki.szd.stcnet.ru
 wiki.tinko.ru
 wiki.vkbudgeting.ru
 wiki02.astralinux.ru
+wikidata.cogmodel.mipt.ru
 wild-bot-max.ru
 wildberries.at
 wildberries.be
@@ -27404,6 +27441,7 @@ www.cn.sveza.com
 www.cntest.fsg.ru
 www.coalmetbank.ru
 www.codifast.ru
+www.cogmodel.mipt.ru
 www.comcor.ru
 www.comfort-max.ru
 www.comfortcredit.ru
@@ -29771,6 +29809,7 @@ www.vasw.ru
 www.vbrr.ru
 www.vc.videos.livejournal.com
 www.vconf.gazprombank.ru
+www.vcs.rt.ru
 www.vdi.mts.ru
 www.vdr2.gazprombank.ru
 www.vebrf-am.ru
@@ -30660,6 +30699,7 @@ zmtech.su
 znai.tech
 znamenka.dev.home.megafon.ru
 znamenka.home.megafon.ru
+znayka.sbertech.ru
 znvo.ru
 zoea.ru
 zolotayakorona.ru
