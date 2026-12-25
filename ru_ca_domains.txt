@@ -538,6 +538,7 @@
 *.bankro.tech
 *.banksaratov.ru
 *.bankstavr.ru
+*.bankvl.ru
 *.barbershops.me
 *.barnaultransmash.ru
 *.bars.group
@@ -2151,6 +2152,7 @@
 *.infarktanet.ru
 *.infinitum-tc.ru
 *.info-uaz.ru
+*.info.gov.ru
 *.info.marketolog.mts.ru
 *.infodec.ru
 *.informhd.ru
@@ -2852,6 +2854,7 @@
 *.minfin.kirov.ru
 *.minfin.rk.gov.ru
 *.minfin.tverreg.ru
+*.minfin74.ru
 *.minfinkbr.ru
 *.minfinrk.ru
 *.minforest.saratov.gov.ru
@@ -3525,6 +3528,7 @@
 *.pda.mil.ru
 *.pda.old.mil.ru
 *.pds-school.geoscan.ru
+*.pec.org.ru
 *.peretok.ru
 *.perfluence.io
 *.perfluence.net
@@ -3761,6 +3765,7 @@
 *.pruvme.ru
 *.psbam.ru
 *.psbii.ru
+*.psbl.ru
 *.psbschool.org
 *.psbst.ru
 *.pscb.ru
@@ -3942,6 +3947,7 @@
 *.radionebo.com
 *.radiosputnik.ru
 *.rag.vk.team
+*.raidix.com
 *.raidix.ru
 *.raif.ru
 *.raiffeisen-capital.ru
@@ -4748,6 +4754,7 @@
 *.sscc.ru
 *.ssl.mts.ru
 *.sslk.org
+*.sso-clients.parksapp.ru
 *.sso.mosreg.ru
 *.ssp.rambler.ru
 *.sspk.spb.ru
@@ -6116,6 +6123,7 @@
 1c.ru
 1c.sfedu.ru
 1c.sv-e.ru
+1c.vash-guru.ru
 1c01.argus-oskol.ru
 1c02.argus-oskol.ru
 1c24.pro
@@ -7923,6 +7931,7 @@ autodiscover.private.fintender.ru
 autodiscover.prodobro.ru
 autodiscover.prof-itgroup.ru
 autodiscover.proletarsky.ru
+autodiscover.psbl.ru
 autodiscover.ptenergo.ru
 autodiscover.public-buh.sovcombank.ru
 autodiscover.pyrus-integra.sovcombank.group
@@ -8308,6 +8317,7 @@ bankpaygine.ru
 bankro.tech
 banksaratov.ru
 bankstavr.ru
+bankvl.ru
 bankwallet.ru
 banner.key.rt.ru
 bappcore1-factoring.mtsbank.ru
@@ -9277,6 +9287,7 @@ cert.nuc-00f09d63ce9c45d1.tougher-astonishment.ru
 cert.nuc-01f4d5c8a293496f.unforgettable-keenly.ru
 cert.nuc-035f37c450e4489c.tougher-astonishment.ru
 cert.nuc-040171df99054744.enthusiastic-delighted.online
+cert.nuc-04990b72134e49e1.genuine-productive.ru
 cert.nuc-052b3277de564500.genuine-productive.ru
 cert.nuc-05ab380190fd4ca2.tougher-astonishment.ru
 cert.nuc-05c32b2e489b437b.respite-blossom.ru
@@ -9370,6 +9381,7 @@ cert.nuc-38f0b5f4e0f44cde.respite-blossom.ru
 cert.nuc-39c49e1f58b34010.unforgettable-keenly.ru
 cert.nuc-39ff672ee01f4208.unforgettable-keenly.ru
 cert.nuc-3bc3bb2dca7244e4.genuine-productive.ru
+cert.nuc-3bfecbf955d94ddf.unforgettable-keenly.ru
 cert.nuc-3c933feb23064991.respite-blossom.ru
 cert.nuc-3cd2fb2c660a4b77.marveled-astonish.online
 cert.nuc-3ced6121775e4497.respite-blossom.ru
@@ -9446,6 +9458,7 @@ cert.nuc-637d74d38ef744a7.tougher-astonishment.ru
 cert.nuc-63e31993d634493f.tougher-astonishment.ru
 cert.nuc-64474452ac914c93.unforgettable-keenly.ru
 cert.nuc-646ca0140ede49d5.unforgettable-keenly.ru
+cert.nuc-646ce20807dd488a.tougher-astonishment.ru
 cert.nuc-64971ed0b62649df.respite-blossom.ru
 cert.nuc-64b3a1f74a8946f9.tougher-astonishment.ru
 cert.nuc-65f3b6edf7304d2c.unforgettable-keenly.ru
@@ -9604,6 +9617,7 @@ cert.nuc-b3a080330ccb4ce3.unforgettable-keenly.ru
 cert.nuc-b3b2aa84fafa4744.unforgettable-keenly.ru
 cert.nuc-b43baed05dc34614.respite-blossom.ru
 cert.nuc-b4507a6e59a9476c.genuine-productive.ru
+cert.nuc-b4ad3ee85ec04390.tougher-astonishment.ru
 cert.nuc-b503bcb7dc054618.genuine-productive.ru
 cert.nuc-b577c86ad97f4dea.genuine-productive.ru
 cert.nuc-b5afe9057d6f4641.tougher-astonishment.ru
@@ -9651,7 +9665,9 @@ cert.nuc-cf8d0042cb554f08.respite-blossom.ru
 cert.nuc-cfa3964276a14f40.tougher-astonishment.ru
 cert.nuc-cfeff8dd64ab40cd.tougher-astonishment.ru
 cert.nuc-d0442ecca1054c33.respite-blossom.ru
+cert.nuc-d0b81628a36f482f.unforgettable-keenly.ru
 cert.nuc-d1007dd250f34741.unforgettable-keenly.ru
+cert.nuc-d150efb0ee67475d.genuine-productive.ru
 cert.nuc-d2e7281539484512.respite-blossom.ru
 cert.nuc-d2faa7b035b14af4.genuine-productive.ru
 cert.nuc-d350f3b5cce54952.genuine-productive.ru
@@ -10321,6 +10337,7 @@ content.sbercloud.ru
 contentift.devicestest.sberbank.ru
 contentstudio.sberclass.ru
 contentuat.devicestest.sberbank.ru
+conti-piter.ru
 contrada-capital.ru
 control-plane.vk.team
 control-ul.ingobank.ru
@@ -10558,6 +10575,7 @@ crie.ru
 crimea.ria.ru
 crl.deltacredit.ru
 crl.tch.ru
+crl1.authority.ru
 crls.yoomoney.ru
 crm-call-prod.mkb.ru
 crm-s3.mws.ru
@@ -14255,6 +14273,7 @@ info.atbbank.ru
 info.datapol.ru
 info.deltacredit.ru
 info.econombank.ru
+info.gov.ru
 info.marketolog.mts.ru
 info.sberbank.ru
 info.spasibosb.ru
@@ -16361,6 +16380,7 @@ mail.procif.ru
 mail.prodobro.ru
 mail.proletarsky.ru
 mail.proton-orel.ru
+mail.psbl.ru
 mail.psi.gigalegal.sber.ru
 mail.psi.legalbpm.sberpravo.ru
 mail.psi.legalforms.sberpravo.ru
@@ -17222,6 +17242,7 @@ mnogo.app
 mnptes.ru
 mnr.gov.ru
 mo-medsvc.ru
+mo-tambov.ru
 mo-trav.gazprombank.ru
 mo-vsk.ru
 mo.sed.rospotrebnadzor.ru
@@ -17348,6 +17369,7 @@ monitoring.gov.ru
 monitoring.mts.ru
 monitoring.mwsapis.ru
 monitoring.sberuniversity.ru
+monitoring.vash-guru.ru
 monitorus.ru
 monolit.com
 monomah.ru
@@ -18443,6 +18465,7 @@ nuc-3d18fdcdacb54ebd.profusion-nonviolence.ru
 nuc-3d7f4daa35934477.finest-recommendation.ru
 nuc-3d9f4eae9f504fde.finest-recommendation.ru
 nuc-3dcf0f4bb13a4c5c.prodigiously-outstrip.ru
+nuc-3e88ed43926544ca.prodigiously-outstrip.ru
 nuc-3f32eaa76fae49ad.profusion-nonviolence.ru
 nuc-4012f03872ca4482.exult-unparalleled.ru
 nuc-40193c593e9c427e.exult-unparalleled.ru
@@ -18469,6 +18492,7 @@ nuc-45d83352d20149ac.finest-recommendation.ru
 nuc-463b7417109a4307.exult-unparalleled.ru
 nuc-4640644dd4bb4551.finest-recommendation.ru
 nuc-46a1d43320ba4567.profusion-nonviolence.ru
+nuc-46c64dbbd35b489b.profusion-nonviolence.ru
 nuc-46e404c17e4147db.finest-recommendation.ru
 nuc-472cc32b404f46d5.profusion-nonviolence.ru
 nuc-4732a30bee124ddf.exult-unparalleled.ru
@@ -18789,6 +18813,7 @@ nuc-adec6ccdae4f4f26.profusion-nonviolence.ru
 nuc-ae7476cc366a465d.exult-unparalleled.ru
 nuc-ae7ed43db9784e86.profusion-nonviolence.ru
 nuc-ae7faad550f0426c.prodigiously-outstrip.ru
+nuc-ae8e0c00b53f4b96.finest-recommendation.ru
 nuc-ae8f59ffed844dcc.finest-recommendation.ru
 nuc-aee1e6d12d8b4d24.prodigiously-outstrip.ru
 nuc-af1fe3352ac54f69.finest-recommendation.ru
@@ -18827,6 +18852,7 @@ nuc-b9e90d5af3e24d70.profusion-nonviolence.ru
 nuc-ba0145917ad843a9.exult-unparalleled.ru
 nuc-ba2fe0a0b32a4233.profusion-nonviolence.ru
 nuc-ba504f60bdd9423b.profusion-nonviolence.ru
+nuc-ba721a5a33de463b.finest-recommendation.ru
 nuc-ba8de61c317b48cc.prodigiously-outstrip.ru
 nuc-bae5537460d64055.prodigiously-outstrip.ru
 nuc-bae5f978af8f4e9b.prodigiously-outstrip.ru
@@ -18886,6 +18912,7 @@ nuc-c950ca6009404763.finest-recommendation.ru
 nuc-c96a94655272435a.finest-recommendation.ru
 nuc-ca6afcc680ef497c.profusion-nonviolence.ru
 nuc-cabea8d4d2cb4301.profusion-nonviolence.ru
+nuc-cb1767458da043c2.prodigiously-outstrip.ru
 nuc-cb4f0ee3810c4df3.prodigiously-outstrip.ru
 nuc-cb692556c58240c7.exult-unparalleled.ru
 nuc-cb7173fddca143c3.finest-recommendation.ru
@@ -19002,6 +19029,7 @@ nuc-f38f54b63dcc49b3.profusion-nonviolence.ru
 nuc-f3d45d606c4c49fa.exult-unparalleled.ru
 nuc-f3d573f8c0b649d9.prodigiously-outstrip.ru
 nuc-f50ba17d74ef4c2c.prodigiously-outstrip.ru
+nuc-f5836ec64c754ace.profusion-nonviolence.ru
 nuc-f5cd4c556fc24661.exult-unparalleled.ru
 nuc-f66c6c50641d41c5.exult-unparalleled.ru
 nuc-f76e952c5e834c95.profusion-nonviolence.ru
@@ -19009,6 +19037,7 @@ nuc-f77bf1214be84aab.finest-recommendation.ru
 nuc-f7bca3989c65444e.profusion-nonviolence.ru
 nuc-f7d05b8e3d2b4f93.exult-unparalleled.ru
 nuc-f8025a5176db448e.finest-recommendation.ru
+nuc-f8459a215e254608.prodigiously-outstrip.ru
 nuc-f87cc817108a431a.profusion-nonviolence.ru
 nuc-f887fa7067cf492f.profusion-nonviolence.ru
 nuc-f950132aa1874e25.exult-unparalleled.ru
@@ -19749,6 +19778,7 @@ owa.plt.site
 owa.prevprx.sovcombank.ru
 owa.private.fintender.ru
 owa.prodobro.ru
+owa.psbl.ru
 owa.public-buh.sovcombank.ru
 owa.pyrus-integra.sovcombank.group
 owa.pyrusbot-ortikon-test.sovcombank.group
@@ -20213,6 +20243,7 @@ pdp.vbrr.ru
 pds-school.geoscan.ru
 pds.gazfond-pn.ru
 pdshi.stv.muzkult.ru
+pec.org.ru
 pechkin.cloud.vk.team
 pensiya.veb.ru
 pentaschool.ru
@@ -21007,6 +21038,7 @@ pskov.megafon.ru
 pskov.staging.megafon.ru
 pskovadmin.ru
 pskovenergosbit.ru
+pskovregiongaz.ru
 psl.pskb.com
 pslsw-clefs0001.cloud.sigma.sbrf.ru
 pss.otpbank.ru
@@ -21198,6 +21230,7 @@ qiwi-callback-cur.tricolor.ru
 qiwi-callback-rel.tricolor.ru
 qlik.demo.sberpravo.ru
 qms.ru
+qpaycext2p.centrinvest.ru
 qpaycextp.centrinvest.ru
 qplus.ru
 qr-help.tander.ru
@@ -21423,6 +21456,7 @@ radius-wifi.bcs.ru
 raencik.duckdns.org
 rag.vk.team
 ragdemo.speechpro.com
+raidix.com
 raidix.ru
 raif.ru
 raiff-sbp-callback-test.tricolor.ru
@@ -21526,6 +21560,7 @@ rdp-v.mtsbank.ru
 rdp.lemark.su
 rdp.mtsbank.ru
 rdp.svgc.ru
+rdp.vash-guru.ru
 rdp2.svgc.ru
 rds.otpbank.ru
 rdsgw.otpbank.ru
@@ -21688,6 +21723,7 @@ research.sberuniversity.ru
 research.sudir.sberbank.ru
 reserv.2mon.ru
 reserv.fixmail.mts.ru
+reserv.vash-guru.ru
 reso-life.ru
 reso-med.ru
 reso.ru
@@ -22035,6 +22071,7 @@ rules.sibintek.ru
 rumail.ncsp.ru
 rumail.rscc.ru
 run.check-ru.ru
+runes.vash-guru.ru
 runner.mts.ru
 rupost.aleksinomz.ru
 rupost.oparina4.ru
@@ -22882,6 +22919,7 @@ serpuhov.dev.home.megafon.ru
 serpuhov.home.megafon.ru
 sertifikaty-mincifry.ru
 serv-food.ru
+server.vash-guru.ru
 serverce.ru
 serverless.sbercloud.tech
 servers.eaglecdn.com
@@ -23788,6 +23826,7 @@ sso-app6.vtb.ru
 sso-buh.sovcombank.ru
 sso-buh.wb-bank.ru
 sso-buh.wb-bank.su
+sso-clients.parksapp.ru
 sso-cur.tricolor.ru
 sso-cur2.tricolor.ru
 sso-dev.tricolor.ru
@@ -23878,11 +23917,13 @@ stage-dc.ru
 stage-dfo.ru
 stage-dmz.akbars.ru
 stage-doc-upload.mos.ru
+stage-elasticsearch.lk.astra-team.ru
 stage-grafana.lk.astra-team.ru
 stage-int.akbars.ru
 stage-jira-ds.astralinux.ru
 stage-jira.astralinux.ru
 stage-jira02.astralinux.ru
+stage-kibana.lk.astra-team.ru
 stage-life-ds.astralinux.ru
 stage-life-dvis.astralinux.ru
 stage-life.astralinux.ru
@@ -24591,6 +24632,7 @@ taxmon.scf-group.ru
 taxmon.trubprom.com
 taxmon.uralaz.ru
 taxmon.wiminvest.ru
+taxmonitoring.marsrussia.ru
 taxtc.ru
 tay.megafon.ru
 tay.staging.megafon.ru
@@ -30214,6 +30256,7 @@ xn--74-6kciaruz2adlrkd2m.xn--p1ai
 xn--74-glcazquyatc.xn--p1ai
 xn--80a1acny.xn--b1alildbc.xn--p1ai
 xn--80a2alo.xn--p1ai
+xn--80a6abec.xn--90acagbhgpca7c8c7f.xn--p1ai
 xn--80aa2azabkj.xn--p1ai
 xn--80aa3ak5a.xn--p1ai
 xn--80aa4ahug.xn--p1ai
@@ -30273,6 +30316,7 @@ xn--80aapbghilqyftr.xn--p1ai
 xn--80aapugigod1b.xn--p1ai
 xn--80aasee0af7fwb.com
 xn--80aatf1agmif2e.xn--p1ai
+xn--80aatfyr8b.xn--90acagbhgpca7c8c7f.xn--p1ai
 xn--80aaudmrjjnf.xn--h1ahn.xn--p1acf
 xn--80aaudmrjjnf.xn--p1acf
 xn--80ab0acbpdb.xn--p1ai
@@ -30361,6 +30405,7 @@ xn--90ab.com
 xn--90ab2c.xn--p1ai
 xn--90ab5b.xn--p1ai
 xn--90ab5f.xn--p1ai
+xn--90acagbhgpca7c8c7f.xn--p1ai
 xn--90aciba4b0afgk.xn--p1ai
 xn--90ad6afdhd.xn--p1ai
 xn--90adf1affdogfm1isa.xn--p1ai
@@ -30600,6 +30645,7 @@ z-proxy.ucp-testing.one-infra.ru
 z-proxy.ucp.one-infra.ru
 z-th.ru
 z.gis-sc.krasnodar.ru
+z1c.altravita-ivf.ru
 zabbix-in.sovcombank.ru
 zabbix-out.sovcombank.ru
 zabbix.bank.moneta.ru
@@ -30618,6 +30664,7 @@ zabbix.mon.sberdevices.ru
 zabbix.psi.legalbpm.sberpravo.ru
 zabbix.sberpravo.ru
 zabbix.sl-tx.ru
+zabbix.vash-guru.ru
 zabbixuib.thbank.ru
 zabota.magnit.ru
 zabroniryi.ru
