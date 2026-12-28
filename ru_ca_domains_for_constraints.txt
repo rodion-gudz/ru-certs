@@ -191,6 +191,7 @@ aladdin-rd.ru
 aladdin.ru
 albank.ru
 albvvp.ru
+aldushin.ru
 alean.ru
 alefbank.ru
 aleksinomz.ru
@@ -1069,6 +1070,7 @@ dk-pay.dev
 dk-pay.ru
 dk-service.ru
 dkbud.ru
+dks-notes.ru
 dldevs.ru
 dltru.org
 dm-forpost.ru
@@ -4102,6 +4104,7 @@ scsbm.ru
 sd-next.ru
 sdco.ru
 sdisk.ru
+sdkgarant.ru
 sdm-gallery.ru
 sdm.ru
 seb.ru
@@ -4877,6 +4880,7 @@ ttender.ru
 ttk.ru
 ttransp.ru
 tubrb.ru
+tulagorgaz.ru
 tulamash.ru
 tulammo.ru
 tulaobr.ru
@@ -5260,6 +5264,7 @@ vtbrussia.ru
 vtbsd.com
 vtbsd.ru
 vtbtoken.ru
+vti.ru
 vtkbank.ru
 vv-domain.ru
 vvsu.ru
