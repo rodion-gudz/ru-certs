@@ -4620,6 +4620,7 @@ t-coreconf.ru
 t-cpa.ru
 t-crypto.by
 t-dengi.ru
+t-dr.ru
 t-finance.ru
 t-hack.ru
 t-inform.ru
