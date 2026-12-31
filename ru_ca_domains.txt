@@ -6452,6 +6452,7 @@ ack-it.online
 acmdm.rshb.ru
 acme-test-nuc.asdkola.org
 acme-test.devops-team.ru
+acme-test.fdd18.ru
 acme-test.ptsecurity.com
 aconf.rt.ru
 acptl.ru
@@ -9613,6 +9614,7 @@ cert.nuc-8753c8b524d64010.respite-blossom.ru
 cert.nuc-879b84083c534cbd.unforgettable-keenly.ru
 cert.nuc-879de3576eee494d.respite-blossom.ru
 cert.nuc-87c9a77b7e8e493d.respite-blossom.ru
+cert.nuc-88ba3d3cfefe4fff.tougher-astonishment.ru
 cert.nuc-89507e332fa24f69.respite-blossom.ru
 cert.nuc-89ec9649a5b04f33.tougher-astonishment.ru
 cert.nuc-8a315dbc31584aa5.genuine-productive.ru
@@ -9634,6 +9636,7 @@ cert.nuc-9120f8986c784dde.respite-blossom.ru
 cert.nuc-92be5d834c874043.tougher-astonishment.ru
 cert.nuc-92d213d64cc445b9.genuine-productive.ru
 cert.nuc-9311bd97606f4f5c.tougher-astonishment.ru
+cert.nuc-935c9e173b3a4c41.respite-blossom.ru
 cert.nuc-93bf06b6b36a4a5b.unforgettable-keenly.ru
 cert.nuc-9400589154764f33.respite-blossom.ru
 cert.nuc-94228febac204fef.unforgettable-keenly.ru
@@ -9796,6 +9799,7 @@ cert.nuc-d52ff73bf1454a72.unforgettable-keenly.ru
 cert.nuc-d6353776a48e4547.tougher-astonishment.ru
 cert.nuc-d6569aba46504ce8.unforgettable-keenly.ru
 cert.nuc-d67722bf85384ab8.tougher-astonishment.ru
+cert.nuc-d7435838e036446c.tougher-astonishment.ru
 cert.nuc-d790073ebece45ab.marveled-astonish.online
 cert.nuc-d7adbe0aa7694af1.tougher-astonishment.ru
 cert.nuc-d90269a171b644da.respite-blossom.ru
@@ -10214,6 +10218,7 @@ cloud.digitallogisticsrzd.ru
 cloud.domrf.ru
 cloud.edge.sberdevices.ru
 cloud.email.rosseti-ural.ru
+cloud.fdweb18.ru
 cloud.geoscan.ru
 cloud.gsfrb.ru
 cloud.inforion.ru
@@ -10473,6 +10478,7 @@ conti-piter.ru
 contrada-capital.ru
 control-plane.vk.team
 control-ul.ingobank.ru
+control.web.fdd18.ru
 conversion.psbank.ru
 copilot.vk.team
 copp78.ru
@@ -15149,6 +15155,7 @@ kevseev.ru
 key.artyomk.ru
 key.rosbizaero.ru
 key.rt.ru
+key.web.fdd18.ru
 keyapis.key.rt.ru
 keycloak-m1.bcs.ru
 keycloak-pcidss.wb-bank.ru
@@ -18765,6 +18772,7 @@ nuc-4ad8c794e2614858.profusion-nonviolence.ru
 nuc-4b1e70c3dc7a4576.exult-unparalleled.ru
 nuc-4b272f5f712a47e6.prodigiously-outstrip.ru
 nuc-4b88b13e61f14fe2.exult-unparalleled.ru
+nuc-4bafe8bbacfd44eb.exult-unparalleled.ru
 nuc-4bb17c38122a4e6d.finest-recommendation.ru
 nuc-4be549eaba624918.finest-recommendation.ru
 nuc-4c0688013f7146b5.profusion-nonviolence.ru
@@ -18794,6 +18802,7 @@ nuc-51f25a86fe214c76.prodigiously-outstrip.ru
 nuc-51f708180e4f42c0.profusion-nonviolence.ru
 nuc-5214778005a34c67.prodigiously-outstrip.ru
 nuc-524f2ebcca1a4274.finest-recommendation.ru
+nuc-53ce732c72764892.exult-unparalleled.ru
 nuc-53d1f421320046fe.exult-unparalleled.ru
 nuc-541b4e60f19b4b29.profusion-nonviolence.ru
 nuc-543c93ac20bf40ff.prodigiously-outstrip.ru
@@ -27154,6 +27163,7 @@ wifiradar.ru
 wifire.megafon.ru
 wiki-sibiriada.ru
 wiki.astralinux.ru
+wiki.ba.ru.net
 wiki.cloud.ru
 wiki.cogmodel.mipt.ru
 wiki.petprojects1.ru
@@ -31081,6 +31091,7 @@ zabbix.demo.gigalegal.sber.ru
 zabbix.demo.sberpravo.ru
 zabbix.demo2.sberpravo.ru
 zabbix.dev.sberpravo.ru
+zabbix.fdweb18.ru
 zabbix.gigalegal.sber.ru
 zabbix.ift.legalbpm.sberpravo.ru
 zabbix.legalbpm.sberpravo.ru
