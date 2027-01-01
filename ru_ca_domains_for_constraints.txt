@@ -348,6 +348,8 @@ aria-best.su
 armgs-proxy.ru
 armgs.team
 armonko.ru
+armx.app
+armx.dev
 arotech.ru
 arsprom.ru
 arsvo.ru
